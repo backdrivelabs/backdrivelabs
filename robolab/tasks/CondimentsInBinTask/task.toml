@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robolab-condiments-in-bin"
+description = "RoboLab `CondimentsInBinTask`: write a robot arm policy that solves the task in Isaac Lab. Sort the sauce condiments into the grey bin."
+keywords = ["robotics", "manipulation", "simulation", "isaac-lab", "robolab", "droid", "semantics", "sorting"]
+
+[metadata]
+benchmark = "RoboLab-120"
+robolab_task = "CondimentsInBinTask"
+robolab_commit = "364f1b8888b6e15f45a87bc918f815cc5ac845ab"
+task_file = "robolab/tasks/benchmark/condiments_in_bin_task.py"
+scene = "bin_condiments.usda"
+attributes = ["semantics", "sorting"]
+difficulty = "complex"
+difficulty_score = 6
+num_subtasks = 4
+episode_seconds = 180
+eval_episodes = 10
+robot = "droid"
+source = "https://github.com/NVlabs/RoboLab"
+paper = "https://arxiv.org/abs/2604.09860"
+license = "Apache-2.0"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 4500
+
+[verifier.env]
+ROBOLAB_TASK = "CondimentsInBinTask"
+ROBOLAB_NUM_ENVS = "10"
+ROBOLAB_NUM_RUNS = "1"
+ROBOLAB_SEED = "0"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 102400
+gpus = 1

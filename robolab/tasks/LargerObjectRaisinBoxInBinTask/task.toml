@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robolab-larger-object-raisin-box-in-bin"
+description = "RoboLab `LargerObjectRaisinBoxInBinTask`: write a robot arm policy that solves the task in Isaac Lab. Place the larger object in the grey bin."
+keywords = ["robotics", "manipulation", "simulation", "isaac-lab", "robolab", "droid", "size"]
+
+[metadata]
+benchmark = "RoboLab-120"
+robolab_task = "LargerObjectRaisinBoxInBinTask"
+robolab_commit = "364f1b8888b6e15f45a87bc918f815cc5ac845ab"
+task_file = "robolab/tasks/benchmark/bigger_object.py"
+scene = "butter_raisin_box_grey_bin.usda"
+attributes = ["size"]
+difficulty = "simple"
+difficulty_score = 1
+num_subtasks = 1
+episode_seconds = 30
+eval_episodes = 10
+robot = "droid"
+source = "https://github.com/NVlabs/RoboLab"
+paper = "https://arxiv.org/abs/2604.09860"
+license = "Apache-2.0"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 3600
+
+[verifier.env]
+ROBOLAB_TASK = "LargerObjectRaisinBoxInBinTask"
+ROBOLAB_NUM_ENVS = "10"
+ROBOLAB_NUM_RUNS = "1"
+ROBOLAB_SEED = "0"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 102400
+gpus = 1

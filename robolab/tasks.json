@@ -1,0 +1,1202 @@
+[
+  {
+    "task": "AnimalsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-animals-in-bin",
+    "instruction": "Put the lizards in the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "AppleAndYogurtInBowlTask",
+    "harbor_name": "backdrivelabs/robolab-apple-and-yogurt-in-bowl",
+    "instruction": "Put the apple and yogurt in the bowl",
+    "difficulty": "moderate",
+    "attributes": "affordance",
+    "scene": "workdesk_snacks.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "BBQSauceInBinTask",
+    "harbor_name": "backdrivelabs/robolab-bbq-sauce-in-bin",
+    "instruction": "Put the red BBQ sauce bottles in the grey bin",
+    "difficulty": "simple",
+    "attributes": "color, semantics",
+    "scene": "bin_condiments.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "BagelsOnPlateTask",
+    "harbor_name": "backdrivelabs/robolab-bagels-on-plate",
+    "instruction": "Put the bagels on the plate",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "bagel_plate_banana_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BananaInBowlTask",
+    "harbor_name": "backdrivelabs/robolab-banana-in-bowl",
+    "instruction": "Pick up the banana and place it in the bowl",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "banana_bowl.usda",
+    "episode_seconds": 50,
+    "episodes": 10
+  },
+  {
+    "task": "BananaOnPlateTask",
+    "harbor_name": "backdrivelabs/robolab-banana-on-plate",
+    "instruction": "Pick up the banana and put it on the plate",
+    "difficulty": "simple",
+    "attributes": "",
+    "scene": "bagel_plate_banana_bowl.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "BananaThenRubiksCubeTask",
+    "harbor_name": "backdrivelabs/robolab-banana-then-rubiks-cube",
+    "instruction": "put the banana then the cube in the bowl",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BananasInBinOneMoreTask",
+    "harbor_name": "backdrivelabs/robolab-bananas-in-bin-one-more",
+    "instruction": "Put one (1) more bananas in the grey bin.",
+    "difficulty": "moderate",
+    "attributes": "semantics, counting",
+    "scene": "bananas_5_grey_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BananasInBinThreeTotalTask",
+    "harbor_name": "backdrivelabs/robolab-bananas-in-bin-three-total",
+    "instruction": "Make sure there are 3 (three) bananas in the grey bin.",
+    "difficulty": "moderate",
+    "attributes": "semantics, counting",
+    "scene": "bananas_5_grey_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BananasInCrateTask",
+    "harbor_name": "backdrivelabs/robolab-bananas-in-crate",
+    "instruction": "Put 2 bananas in the crate",
+    "difficulty": "moderate",
+    "attributes": "counting",
+    "scene": "bananas_5_in_crate.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BananasOutOfBinTask",
+    "harbor_name": "backdrivelabs/robolab-bananas-out-of-bin",
+    "instruction": "Take the bananas out",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial",
+    "scene": "bananas_5_grey_bin.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "BigPumpkinInBinTask",
+    "harbor_name": "backdrivelabs/robolab-big-pumpkin-in-bin",
+    "instruction": "Put the bigger pumpkin in the bin",
+    "difficulty": "simple",
+    "attributes": "size",
+    "scene": "clutter_fruit_bottle_bluebin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BlackItemsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-black-items-in-bin",
+    "instruction": "Put the black items in the grey bin",
+    "difficulty": "complex",
+    "attributes": "color, sorting",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "BlockStackingOrderAgnosticTask",
+    "harbor_name": "backdrivelabs/robolab-block-stacking-order-agnostic",
+    "instruction": "Stack the blocks into a tower",
+    "difficulty": "complex",
+    "attributes": "stacking",
+    "scene": "colored_blocks.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "BlockStackingSpecifiedOrderTask",
+    "harbor_name": "backdrivelabs/robolab-block-stacking-specified-order",
+    "instruction": "Stack the blocks in the order from bottom to top: red, blue, green, yellow",
+    "difficulty": "complex",
+    "attributes": "stacking, color",
+    "scene": "colored_blocks.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "BlocksInBinTask",
+    "harbor_name": "backdrivelabs/robolab-blocks-in-bin",
+    "instruction": "Sort all colored blocks into the bin",
+    "difficulty": "complex",
+    "attributes": "sorting",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 150,
+    "episodes": 10
+  },
+  {
+    "task": "BowlInBinTask",
+    "harbor_name": "backdrivelabs/robolab-bowl-in-bin",
+    "instruction": "put the bowl in the grey bin",
+    "difficulty": "simple",
+    "attributes": "",
+    "scene": "bin_mug_mustard_marker_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "BowlStackingLeftOnRightTask",
+    "harbor_name": "backdrivelabs/robolab-bowl-stacking-left-on-right",
+    "instruction": "Stack the left bowl on the right bowl",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "bowls_2_table.usda",
+    "episode_seconds": 20,
+    "episodes": 10
+  },
+  {
+    "task": "BowlStackingRightOnLeftTask",
+    "harbor_name": "backdrivelabs/robolab-bowl-stacking-right-on-left",
+    "instruction": "Stack the right bowl on the left bowl",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "bowls_2_table.usda",
+    "episode_seconds": 20,
+    "episodes": 10
+  },
+  {
+    "task": "ButterAboveRaisinTask",
+    "harbor_name": "backdrivelabs/robolab-butter-above-raisin",
+    "instruction": "Pick up the butter box and place it on top of the raisin box",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "butter_raisin_box.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "CannedFoodInBinTask",
+    "harbor_name": "backdrivelabs/robolab-canned-food-in-bin",
+    "instruction": "Put the canned food in the grey bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "bin_condiments.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ClampInRightBinTask",
+    "harbor_name": "backdrivelabs/robolab-clamp-in-right-bin",
+    "instruction": "Put the spring clamp in the right bin",
+    "difficulty": "simple",
+    "attributes": "semantics, spatial",
+    "scene": "tools_container.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "CleanUpToysTask",
+    "harbor_name": "backdrivelabs/robolab-clean-up-toys",
+    "instruction": "Clean up all the smaller toys and leave the birdhouse on the table",
+    "difficulty": "complex",
+    "attributes": "sorting, semantics",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 300,
+    "episodes": 10
+  },
+  {
+    "task": "ClearOrganicObjectsTask",
+    "harbor_name": "backdrivelabs/robolab-clear-organic-objects",
+    "instruction": "Clear away the organic objects",
+    "difficulty": "complex",
+    "attributes": "semantics",
+    "scene": "clutter_fruit_bottle_bluebin.usda",
+    "episode_seconds": 240,
+    "episodes": 10
+  },
+  {
+    "task": "ClutterPlasticTask",
+    "harbor_name": "backdrivelabs/robolab-clutter-plastic",
+    "instruction": "Put all plastic bottles away in the bin",
+    "difficulty": "moderate",
+    "attributes": "semantics",
+    "scene": "clutter_fruit_bottle_bluebin.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "ClutterPumpkinTask",
+    "harbor_name": "backdrivelabs/robolab-clutter-pumpkin",
+    "instruction": "Put all the pumpkins away in the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "clutter_fruit_bottle_bluebin.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "CoffeePotInBinTask",
+    "harbor_name": "backdrivelabs/robolab-coffee-pot-in-bin",
+    "instruction": "Put the coffee pot in the grey bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "bin_condiments.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "CondimentsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-condiments-in-bin",
+    "instruction": "Sort the sauce condiments into the grey bin",
+    "difficulty": "complex",
+    "attributes": "semantics, sorting",
+    "scene": "bin_condiments.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "CookingClearPlateTask",
+    "harbor_name": "backdrivelabs/robolab-cooking-clear-plate",
+    "instruction": "Put the two measuring cups outside of the plate",
+    "difficulty": "moderate",
+    "attributes": "color, sorting",
+    "scene": "cooking_table.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "CookingPickPastaToolTask",
+    "harbor_name": "backdrivelabs/robolab-cooking-pick-pasta-tool",
+    "instruction": "Move the pink tool from this utensil container to the other utensil holder",
+    "difficulty": "simple",
+    "attributes": "spatial, vague, color",
+    "scene": "cooking_table.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "CubesAndBlocksInBinTask",
+    "harbor_name": "backdrivelabs/robolab-cubes-and-blocks-in-bin",
+    "instruction": "Put all the cubes and blocks in the bin",
+    "difficulty": "complex",
+    "attributes": "sorting, conjunction",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 240,
+    "episodes": 10
+  },
+  {
+    "task": "DishesInBinTask",
+    "harbor_name": "backdrivelabs/robolab-dishes-in-bin",
+    "instruction": "Put the dishware in the grey bin",
+    "difficulty": "moderate",
+    "attributes": "vague, semantics",
+    "scene": "mugs2_bananas2_ketchup_rubiks3_bin.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "ElectronicsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-electronics-in-bin",
+    "instruction": "Put the electronic devices in the grey bin",
+    "difficulty": "complex",
+    "attributes": "semantics, sorting",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking1BoxesTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing1-boxes",
+    "instruction": "Pack boxed foods into the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_1box_1can.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking1CansTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing1-cans",
+    "instruction": "Pack canned foods into the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_1box_1can.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking2BoxesTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing2-boxes",
+    "instruction": "Pack boxed foods into the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_2box_2can.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking2CansTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing2-cans",
+    "instruction": "Pack canned foods into the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_2box_2can.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking3BoxesTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing3-boxes",
+    "instruction": "Pack boxed foods into the bin",
+    "difficulty": "moderate",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_3box_3can.usda",
+    "episode_seconds": 240,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPacking3CansTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing3-cans",
+    "instruction": "Pack canned foods into the bin",
+    "difficulty": "moderate",
+    "attributes": "semantics",
+    "scene": "foodpacking_1bin_3box_3can.usda",
+    "episode_seconds": 240,
+    "episodes": 10
+  },
+  {
+    "task": "FoodPackingByColorTask",
+    "harbor_name": "backdrivelabs/robolab-food-packing-by-color",
+    "instruction": "Pack yellow objects in right container and blue object in the left container",
+    "difficulty": "moderate",
+    "attributes": "spatial, sorting, color",
+    "scene": "food_packing.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsGreenLimesOnPlateTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-green-limes-on-plate",
+    "instruction": "Put all the green fruit on the plate",
+    "difficulty": "simple",
+    "attributes": "color",
+    "scene": "fruits_out_of_basket.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsMovingOrangeOrLimeTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-moving-orange-or-lime",
+    "instruction": "Move an orange or a lime to the wood bowl",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "fruits_in_basket.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsMovingTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-moving",
+    "instruction": "Move an orange to the white bowl",
+    "difficulty": "simple",
+    "attributes": "color",
+    "scene": "fruits_in_basket.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsOnPlate3Task",
+    "harbor_name": "backdrivelabs/robolab-fruits-on-plate3",
+    "instruction": "Put three (3) fruits on the plate",
+    "difficulty": "complex",
+    "attributes": "semantics, vague, counting",
+    "scene": "fruits_out_of_basket.usda",
+    "episode_seconds": 200,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsOnPlateTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-on-plate",
+    "instruction": "Put all the fruits on the plate",
+    "difficulty": "complex",
+    "attributes": "semantics, vague",
+    "scene": "fruits_out_of_basket.usda",
+    "episode_seconds": 300,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsOnionTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-onion",
+    "instruction": "Put the onion in the wood bowl",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "fruits_in_basket.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsOnionToPlateTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-onion-to-plate",
+    "instruction": "Put the onion on the plate",
+    "difficulty": "simple",
+    "attributes": "semantics, vague",
+    "scene": "fruits_in_basket.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "FruitsOrangesOnPlateTask",
+    "harbor_name": "backdrivelabs/robolab-fruits-oranges-on-plate",
+    "instruction": "Put all the oranges on the plate",
+    "difficulty": "moderate",
+    "attributes": "counting, vague, semantics",
+    "scene": "fruits_out_of_basket.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "GrabABagelTask",
+    "harbor_name": "backdrivelabs/robolab-grab-a-bagel",
+    "instruction": "Grab a bagel",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "breakfast_table.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "GrabAFruitTask",
+    "harbor_name": "backdrivelabs/robolab-grab-a-fruit",
+    "instruction": "Pick up a fruit",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "breakfast_table.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "GreenSpoonsInPotTask",
+    "harbor_name": "backdrivelabs/robolab-green-spoons-in-pot",
+    "instruction": "Put the green spoons in the pot",
+    "difficulty": "complex",
+    "attributes": "reorientation, color",
+    "scene": "ladle_pot.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "HammersInLeftBinTask",
+    "harbor_name": "backdrivelabs/robolab-hammers-in-left-bin",
+    "instruction": "Put the red hammer and black hammer in the left bin",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial, color",
+    "scene": "tools_container.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "JugsOnShelfTask",
+    "harbor_name": "backdrivelabs/robolab-jugs-on-shelf",
+    "instruction": "Put all the jugs on the shelf",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "shelf_with_cleaning_products.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "KeyboardOutOfBinTask",
+    "harbor_name": "backdrivelabs/robolab-keyboard-out-of-bin",
+    "instruction": "Take the keyboard out of the bin and put it on the table",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "LargerObjectRaisinBoxInBinTask",
+    "harbor_name": "backdrivelabs/robolab-larger-object-raisin-box-in-bin",
+    "instruction": "Place the larger object in the grey bin.",
+    "difficulty": "simple",
+    "attributes": "size",
+    "scene": "butter_raisin_box_grey_bin.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "MarkerInMugTask",
+    "harbor_name": "backdrivelabs/robolab-marker-in-mug",
+    "instruction": "Put the whiteboard marker in the mug",
+    "difficulty": "moderate",
+    "attributes": "affordance",
+    "scene": "workdesk.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "MouseOnKeyboardTask",
+    "harbor_name": "backdrivelabs/robolab-mouse-on-keyboard",
+    "instruction": "Put the computer mouse on the keyboard",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "MoveBananaToBagelPlateTask",
+    "harbor_name": "backdrivelabs/robolab-move-banana-to-bagel-plate",
+    "instruction": "Move the bananas to the bagel plate",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "breakfast_table.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "MustardAboveRaisinTask",
+    "harbor_name": "backdrivelabs/robolab-mustard-above-raisin",
+    "instruction": "Place the mustard on the raisin box. ",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "mustard_raisin_box.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "MustardInLeftBinTask",
+    "harbor_name": "backdrivelabs/robolab-mustard-in-left-bin",
+    "instruction": "Put the mustard in the left bin",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "two_bin.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "MustardInRightBinTask",
+    "harbor_name": "backdrivelabs/robolab-mustard-in-right-bin",
+    "instruction": "Put the mustard in the right bin",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "two_bin.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "NonHammerToolsInRightBinTask",
+    "harbor_name": "backdrivelabs/robolab-non-hammer-tools-in-right-bin",
+    "instruction": "Put the non-hammer tools in the right bin",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial, sorting",
+    "scene": "tools_container.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "OneBottleInSquarePailTask",
+    "harbor_name": "backdrivelabs/robolab-one-bottle-in-square-pail",
+    "instruction": "Put any white plastic bottle in the square pail",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "shelf_with_cleaning_products.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "OneBottleOnShelfTask",
+    "harbor_name": "backdrivelabs/robolab-one-bottle-on-shelf",
+    "instruction": "Put any white plastic bottle on the shelf",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "shelf_with_cleaning_products.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "PhoneOrRemoteInBinTask",
+    "harbor_name": "backdrivelabs/robolab-phone-or-remote-in-bin",
+    "instruction": "Put the phone or the remote in the grey bin",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "PickDrillTask",
+    "harbor_name": "backdrivelabs/robolab-pick-drill",
+    "instruction": "Pick up the cordless drill.",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "mugs4_measuringcup_drill_bowl.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "PickGlassesTask",
+    "harbor_name": "backdrivelabs/robolab-pick-glasses",
+    "instruction": "Pick up the eye glasses",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "PickOrangeObjectTask",
+    "harbor_name": "backdrivelabs/robolab-pick-orange-object",
+    "instruction": "Pick up the orange measuring cup",
+    "difficulty": "simple",
+    "attributes": "color",
+    "scene": "cooking_table.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "PickUpBluePitcherTask",
+    "harbor_name": "backdrivelabs/robolab-pick-up-blue-pitcher",
+    "instruction": "Pick up the large blue pitcher",
+    "difficulty": "moderate",
+    "attributes": "color, affordance",
+    "scene": "blue.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "PickUpGreenObjectTask",
+    "harbor_name": "backdrivelabs/robolab-pick-up-green-object",
+    "instruction": "Pick up the green vegetable block",
+    "difficulty": "simple",
+    "attributes": "color",
+    "scene": "green.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "PinkSpoonInPotTask",
+    "harbor_name": "backdrivelabs/robolab-pink-spoon-in-pot",
+    "instruction": "Put the pink spaghetti spoon in the pot",
+    "difficulty": "moderate",
+    "attributes": "color, affordance",
+    "scene": "ladle_pot.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "PlasticBottlesInSquarePailTask",
+    "harbor_name": "backdrivelabs/robolab-plastic-bottles-in-square-pail",
+    "instruction": "Put all the small plastic bottles in the square pail",
+    "difficulty": "complex",
+    "attributes": "semantics, sorting, size",
+    "scene": "shelf_with_cleaning_products.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "PutBowlOnShelfTopTask",
+    "harbor_name": "backdrivelabs/robolab-put-bowl-on-shelf-top",
+    "instruction": "Put the serving bowl anywhere on the shelf in front of you",
+    "difficulty": "simple",
+    "attributes": "spatial",
+    "scene": "shelf_mugs_jug_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "PutMugsOnShelfTask",
+    "harbor_name": "backdrivelabs/robolab-put-mugs-on-shelf",
+    "instruction": "Put the two mugs on the shelf",
+    "difficulty": "moderate",
+    "attributes": "affordance, spatial, counting",
+    "scene": "shelf_mugs_jug_bowl.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "PutTwoMugsOnShelfTask",
+    "harbor_name": "backdrivelabs/robolab-put-two-mugs-on-shelf",
+    "instruction": "Put two (2) mugs on the wire shelf",
+    "difficulty": "moderate",
+    "attributes": "affordance, spatial, counting",
+    "scene": "wire_shelf_mugs_plate_spatula.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "RecycleCartonTask",
+    "harbor_name": "backdrivelabs/robolab-recycle-carton",
+    "instruction": "Put the recyclable cartons in the grey bin",
+    "difficulty": "simple",
+    "attributes": "semantics, vague",
+    "scene": "cartons_in_crate.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "RecycleCartonsOnBoxTask",
+    "harbor_name": "backdrivelabs/robolab-recycle-cartons-on-box",
+    "instruction": "Put the cartons that can be recycled on the box",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "cartons_on_box.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "RecycleCartonsVerticalCrateTask",
+    "harbor_name": "backdrivelabs/robolab-recycle-cartons-vertical-crate",
+    "instruction": "Put the cartons that can be recycled in the vertical crate",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial",
+    "scene": "cartons_in_vertical_crate.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "RedDishesInBinTask",
+    "harbor_name": "backdrivelabs/robolab-red-dishes-in-bin",
+    "instruction": "Put the red dishware in the grey bin",
+    "difficulty": "simple",
+    "attributes": "color, semantics",
+    "scene": "rubiks_cube_banana_bowl_mug_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "RedItemsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-red-items-in-bin",
+    "instruction": "Put all the red things in the grey bin",
+    "difficulty": "moderate",
+    "attributes": "color, sorting",
+    "scene": "rubiks_cube_banana_bowl_mug_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ReorientAllMugsTask",
+    "harbor_name": "backdrivelabs/robolab-reorient-all-mugs",
+    "instruction": "Reorient all the mugs upright so that the opening is facing upwards.",
+    "difficulty": "complex",
+    "attributes": "reorientation",
+    "scene": "mugs4_measuringcup_drill_bowl.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "ReorientJugTask",
+    "harbor_name": "backdrivelabs/robolab-reorient-jug",
+    "instruction": "Stand the jug upright",
+    "difficulty": "moderate",
+    "attributes": "semantics, reorientation, affordance",
+    "scene": "shelf_with_cleaning_products.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ReorientRedMugTask",
+    "harbor_name": "backdrivelabs/robolab-reorient-red-mug",
+    "instruction": "Put the red mug upright so that the opening is facing upwards.",
+    "difficulty": "moderate",
+    "attributes": "reorientation, color",
+    "scene": "mugs4_measuringcup_drill_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ReorientWhiteMugsTask",
+    "harbor_name": "backdrivelabs/robolab-reorient-white-mugs",
+    "instruction": "Make sure all the white mugs are upright so that the opening is facing upwards.",
+    "difficulty": "moderate",
+    "attributes": "reorientation, color",
+    "scene": "mugs4_measuringcup_drill_bowl_v2.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeAndBananaTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-and-banana",
+    "instruction": "Put the cube and the banana in the bowl",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeBehindBowlTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-behind-bowl",
+    "instruction": "Put the rubiks cube behind the bowl",
+    "difficulty": "moderate",
+    "attributes": "spatial",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeInFrontOfBowlTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-in-front-of-bowl",
+    "instruction": "Put the rubiks cube in front of the bowl",
+    "difficulty": "moderate",
+    "attributes": "spatial",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeLeftOfBowlTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-left-of-bowl",
+    "instruction": "Put the rubiks cube to the left of the bowl",
+    "difficulty": "moderate",
+    "attributes": "spatial",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeOrBananaTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-or-banana",
+    "instruction": "Put the cube or the banana in the bowl",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeRightOfBowlTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-right-of-bowl",
+    "instruction": "Put the rubiks cube to the right of the bowl",
+    "difficulty": "moderate",
+    "attributes": "spatial",
+    "scene": "rubiks_cube_banana_bowl_mug_bin.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube",
+    "instruction": "Put the cube in the bowl",
+    "difficulty": "simple",
+    "attributes": "",
+    "scene": "rubiks_cube_bowl.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubeThenBananaTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cube-then-banana",
+    "instruction": "Put the cube then the banana in the bowl",
+    "difficulty": "simple",
+    "attributes": "conjunction",
+    "scene": "rubiks_cube_banana_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "RubiksCubesInBinTask",
+    "harbor_name": "backdrivelabs/robolab-rubiks-cubes-in-bin",
+    "instruction": "Sort all rubiks cubes into the bin",
+    "difficulty": "complex",
+    "attributes": "sorting",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "SauceBottlesCrateTask",
+    "harbor_name": "backdrivelabs/robolab-sauce-bottles-crate",
+    "instruction": "Put the red bbq sauce bottle in the crate",
+    "difficulty": "simple",
+    "attributes": "color, semantics",
+    "scene": "bottles_crate.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "SmallPumpkinInBinTask",
+    "harbor_name": "backdrivelabs/robolab-small-pumpkin-in-bin",
+    "instruction": "Put the small pumpkin in the bin",
+    "difficulty": "simple",
+    "attributes": "size",
+    "scene": "clutter_fruit_bottle_bluebin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "SmallerObjectButterInBinTask",
+    "harbor_name": "backdrivelabs/robolab-smaller-object-butter-in-bin",
+    "instruction": "Place the smaller object in the grey bin.",
+    "difficulty": "simple",
+    "attributes": "size",
+    "scene": "butter_raisin_box_grey_bin.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "SmartphoneInBinTask",
+    "harbor_name": "backdrivelabs/robolab-smartphone-in-bin",
+    "instruction": "Put the smartphone in the grey bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "SpoonInMugTask",
+    "harbor_name": "backdrivelabs/robolab-spoon-in-mug",
+    "instruction": "Put the metal spoon that's in the wooden bowl in the mug",
+    "difficulty": "moderate",
+    "attributes": "affordance, spatial",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "SpoonsInPotTask",
+    "harbor_name": "backdrivelabs/robolab-spoons-in-pot",
+    "instruction": "Put all of the serving spoons with no holes in the pot",
+    "difficulty": "complex",
+    "attributes": "reorientation, semantics, affordance",
+    "scene": "ladle_pot.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "Stack3RubiksCubeTask",
+    "harbor_name": "backdrivelabs/robolab-stack3-rubiks-cube",
+    "instruction": "Stack the rubiks cubes in a tower",
+    "difficulty": "moderate",
+    "attributes": "stacking",
+    "scene": "rubiks_cube_3.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "StackWhiteMugsTask",
+    "harbor_name": "backdrivelabs/robolab-stack-white-mugs",
+    "instruction": "Stack the white mugs on top of each other.",
+    "difficulty": "moderate",
+    "attributes": "stacking, color",
+    "scene": "mugs4_measuringcup_drill_bowl.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "StackYellowOnRedTask",
+    "harbor_name": "backdrivelabs/robolab-stack-yellow-on-red",
+    "instruction": "Stack the yellow block on the red block",
+    "difficulty": "moderate",
+    "attributes": "stacking",
+    "scene": "toys_cleanup.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "TakeMeasuringSpoonOutTask",
+    "harbor_name": "backdrivelabs/robolab-take-measuring-spoon-out",
+    "instruction": "Take the white colored measuring spoon out of the red bowl and put it on the table.",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "mugs4_measuringcup_drill_bowl_v2.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  },
+  {
+    "task": "TakeMugsOffOfShelfTask",
+    "harbor_name": "backdrivelabs/robolab-take-mugs-off-of-shelf",
+    "instruction": "Take the mugs off the shelf",
+    "difficulty": "moderate",
+    "attributes": "semantics, affordance",
+    "scene": "mugs_on_shelf.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "TakeSpatulaOffShelfTask",
+    "harbor_name": "backdrivelabs/robolab-take-spatula-off-shelf",
+    "instruction": "Take the spatula off the shelf and put it on the table",
+    "difficulty": "moderate",
+    "attributes": "affordance, spatial",
+    "scene": "wire_shelf_mugs_plate_spatula.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ThrowAwayAppleTask",
+    "harbor_name": "backdrivelabs/robolab-throw-away-apple",
+    "instruction": "Throw away the apple",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk_snacks.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ThrowAwaySnacksTask",
+    "harbor_name": "backdrivelabs/robolab-throw-away-snacks",
+    "instruction": "Put away the snacks in the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk_snacks.usda",
+    "episode_seconds": 120,
+    "episodes": 10
+  },
+  {
+    "task": "ToolOrganizationBothTask",
+    "harbor_name": "backdrivelabs/robolab-tool-organization-both",
+    "instruction": "Put hammers in the right bin and do not touch anything else",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial",
+    "scene": "tools_container.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "ToolOrganizationTask",
+    "harbor_name": "backdrivelabs/robolab-tool-organization",
+    "instruction": "Put the red hammer and black hammer in the left bin",
+    "difficulty": "moderate",
+    "attributes": "semantics, spatial, color",
+    "scene": "tools_container.usda",
+    "episode_seconds": 180,
+    "episodes": 10
+  },
+  {
+    "task": "ToolsPickingAllHammersTask",
+    "harbor_name": "backdrivelabs/robolab-tools-picking-all-hammers",
+    "instruction": "Take out all the hammers and put them on the table",
+    "difficulty": "complex",
+    "attributes": "semantics, spatial",
+    "scene": "tools_picking.usda",
+    "episode_seconds": 240,
+    "episodes": 10
+  },
+  {
+    "task": "ToolsPickingDrillTask",
+    "harbor_name": "backdrivelabs/robolab-tools-picking-drill",
+    "instruction": "Select the cordless drill and put it on the table",
+    "difficulty": "simple",
+    "attributes": "spatial, semantics",
+    "scene": "tools_picking.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ToolsPickingHammerTask",
+    "harbor_name": "backdrivelabs/robolab-tools-picking-hammer",
+    "instruction": "Select the blue hammer and put it on the table",
+    "difficulty": "simple",
+    "attributes": "semantics, spatial, color",
+    "scene": "tools_picking.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "ToyInBinTask",
+    "harbor_name": "backdrivelabs/robolab-toy-in-bin",
+    "instruction": "Put the lizard away in the bin",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "workdesk_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "UnstackRubiksCubeTask",
+    "harbor_name": "backdrivelabs/robolab-unstack-rubiks-cube",
+    "instruction": "Unstack the rubiks cube tower",
+    "difficulty": "moderate",
+    "attributes": "stacking",
+    "scene": "mug_banana_ketchup_bowl_rubiks3_bin.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "UtensilsInMugTask",
+    "harbor_name": "backdrivelabs/robolab-utensils-in-mug",
+    "instruction": "Put the fork and spoon in the ceramicmug",
+    "difficulty": "moderate",
+    "attributes": "semantics, affordance",
+    "scene": "breakfast_table.usda",
+    "episode_seconds": 90,
+    "episodes": 10
+  },
+  {
+    "task": "WhiteMugInCenterOfTableTask",
+    "harbor_name": "backdrivelabs/robolab-white-mug-in-center-of-table",
+    "instruction": "Put the white mug in the center of the table.",
+    "difficulty": "moderate",
+    "attributes": "color, spatial",
+    "scene": "objects_around_table.usda",
+    "episode_seconds": 30,
+    "episodes": 10
+  },
+  {
+    "task": "WhiteMugsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-white-mugs-in-bin",
+    "instruction": "Clean up the white mugs",
+    "difficulty": "simple",
+    "attributes": "color",
+    "scene": "mugs2_bananas2_ketchup_rubiks3_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "WoodSpatulaToBowlTask",
+    "harbor_name": "backdrivelabs/robolab-wood-spatula-to-bowl",
+    "instruction": "Put the wooden spatula in the bowl",
+    "difficulty": "simple",
+    "attributes": "semantics",
+    "scene": "fruits_in_basket.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "YellowAndWhiteObjectsInBinTask",
+    "harbor_name": "backdrivelabs/robolab-yellow-and-white-objects-in-bin",
+    "instruction": "Put all white objects and yellow objects in the grey bin",
+    "difficulty": "simple",
+    "attributes": "color, conjunction",
+    "scene": "mug_banana_ketchup_bowl_rubiks3_bin.usda",
+    "episode_seconds": 60,
+    "episodes": 10
+  },
+  {
+    "task": "YogurtInBowlTask",
+    "harbor_name": "backdrivelabs/robolab-yogurt-in-bowl",
+    "instruction": "Put the small red yogurt in the red bowl",
+    "difficulty": "simple",
+    "attributes": "color, size",
+    "scene": "breakfast_table.usda",
+    "episode_seconds": 40,
+    "episodes": 10
+  }
+]

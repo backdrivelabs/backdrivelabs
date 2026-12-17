@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robolab-reorient-white-mugs"
+description = "RoboLab `ReorientWhiteMugsTask`: write a robot arm policy that solves the task in Isaac Lab. Make sure all the white mugs are upright so that the opening is facing upwards."
+keywords = ["robotics", "manipulation", "simulation", "isaac-lab", "robolab", "droid", "reorientation", "color"]
+
+[metadata]
+benchmark = "RoboLab-120"
+robolab_task = "ReorientWhiteMugsTask"
+robolab_commit = "364f1b8888b6e15f45a87bc918f815cc5ac845ab"
+task_file = "robolab/tasks/benchmark/reorient_white_mugs.py"
+scene = "mugs4_measuringcup_drill_bowl_v2.usda"
+attributes = ["reorientation", "color"]
+difficulty = "moderate"
+difficulty_score = 4
+num_subtasks = 1
+episode_seconds = 60
+eval_episodes = 10
+robot = "droid"
+source = "https://github.com/NVlabs/RoboLab"
+paper = "https://arxiv.org/abs/2604.09860"
+license = "Apache-2.0"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 3600
+
+[verifier.env]
+ROBOLAB_TASK = "ReorientWhiteMugsTask"
+ROBOLAB_NUM_ENVS = "10"
+ROBOLAB_NUM_RUNS = "1"
+ROBOLAB_SEED = "0"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 102400
+gpus = 1
