@@ -1,0 +1,542 @@
+[
+  {
+    "task": "align_blocks",
+    "harbor_name": "backdrivelabs/robodojo-align-blocks",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 200,
+    "instruction": "Use the set square to push the three blocks into a straight, aligned row, then reset the robot arm.",
+    "static_instruction": true
+  },
+  {
+    "task": "arrange_largest_number",
+    "harbor_name": "backdrivelabs/robodojo-arrange-largest-number",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 1050,
+    "instruction": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+    "static_instruction": true
+  },
+  {
+    "task": "arrange_largest_number_random",
+    "harbor_name": "backdrivelabs/robodojo-arrange-largest-number-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 1050,
+    "instruction": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+    "static_instruction": true
+  },
+  {
+    "task": "build_tower",
+    "harbor_name": "backdrivelabs/robodojo-build-tower",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1050,
+    "instruction": "Build a tower using the wooden blocks and wooden boards.",
+    "static_instruction": true
+  },
+  {
+    "task": "classify_objects",
+    "harbor_name": "backdrivelabs/robodojo-classify-objects",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1100,
+    "instruction": "Sort the objects by category into the three baskets.",
+    "static_instruction": true
+  },
+  {
+    "task": "classify_objects_by_language",
+    "harbor_name": "backdrivelabs/robodojo-classify-objects-by-language",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1100,
+    "instruction": "The instruction is generated per episode; see `obs[\"instruction\"]`.",
+    "static_instruction": false
+  },
+  {
+    "task": "cover_blocks",
+    "harbor_name": "backdrivelabs/robodojo-cover-blocks",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 800,
+    "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",
+    "static_instruction": true
+  },
+  {
+    "task": "deposit_coin",
+    "harbor_name": "backdrivelabs/robodojo-deposit-coin",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 300,
+    "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank.",
+    "static_instruction": true
+  },
+  {
+    "task": "fasten_screws",
+    "harbor_name": "backdrivelabs/robodojo-fasten-screws",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1900,
+    "instruction": "Screw each nut onto the bolt of the same color.",
+    "static_instruction": true
+  },
+  {
+    "task": "fill_egg_holder",
+    "harbor_name": "backdrivelabs/robodojo-fill-egg-holder",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "Place the four eggs from the basket into the egg holder, then close the lid.",
+    "static_instruction": true
+  },
+  {
+    "task": "fill_pen_holder",
+    "harbor_name": "backdrivelabs/robodojo-fill-pen-holder",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1100,
+    "instruction": "Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",
+    "static_instruction": true
+  },
+  {
+    "task": "fold_clothes",
+    "harbor_name": "backdrivelabs/robodojo-fold-clothes",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 500,
+    "instruction": "Fold the clothes neatly.",
+    "static_instruction": true
+  },
+  {
+    "task": "fold_clothes_random",
+    "harbor_name": "backdrivelabs/robodojo-fold-clothes-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 500,
+    "instruction": "Fold the clothes neatly.",
+    "static_instruction": true
+  },
+  {
+    "task": "general_pickup",
+    "harbor_name": "backdrivelabs/robodojo-general-pickup",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 200,
+    "instruction": "Pick up the <target> by 10 cm. (placeholders such as `<target>` are filled in per episode)",
+    "static_instruction": true
+  },
+  {
+    "task": "hang_mugs",
+    "harbor_name": "backdrivelabs/robodojo-hang-mugs",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Hang all the mugs on the mug rack.",
+    "static_instruction": true
+  },
+  {
+    "task": "hang_mugs_random",
+    "harbor_name": "backdrivelabs/robodojo-hang-mugs-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Hang all the mugs on the mug rack.",
+    "static_instruction": true
+  },
+  {
+    "task": "imitate_sorting_sequence",
+    "harbor_name": "backdrivelabs/robodojo-imitate-sorting-sequence",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1600,
+    "instruction": "Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",
+    "static_instruction": true
+  },
+  {
+    "task": "insert_key",
+    "harbor_name": "backdrivelabs/robodojo-insert-key",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 300,
+    "instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",
+    "static_instruction": true
+  },
+  {
+    "task": "insert_tubes",
+    "harbor_name": "backdrivelabs/robodojo-insert-tubes",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 500,
+    "instruction": "Insert the three tubes into the rack one by one.",
+    "static_instruction": true
+  },
+  {
+    "task": "make_kong",
+    "harbor_name": "backdrivelabs/robodojo-make-kong",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 600,
+    "instruction": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",
+    "static_instruction": true
+  },
+  {
+    "task": "make_toast",
+    "harbor_name": "backdrivelabs/robodojo-make-toast",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 1400,
+    "instruction": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+    "static_instruction": true
+  },
+  {
+    "task": "make_toast_random",
+    "harbor_name": "backdrivelabs/robodojo-make-toast-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 1400,
+    "instruction": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+    "static_instruction": true
+  },
+  {
+    "task": "match_and_pick_from_conveyor",
+    "harbor_name": "backdrivelabs/robodojo-match-and-pick-from-conveyor",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "Remember the first object on the conveyor, then pick the matching object when it appears again.",
+    "static_instruction": true
+  },
+  {
+    "task": "organize_table",
+    "harbor_name": "backdrivelabs/robodojo-organize-table",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1000,
+    "instruction": "Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",
+    "static_instruction": true
+  },
+  {
+    "task": "pack_objects_into_box",
+    "harbor_name": "backdrivelabs/robodojo-pack-objects-into-box",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 1300,
+    "instruction": "Place all the objects into the box with their front sides facing left.",
+    "static_instruction": true
+  },
+  {
+    "task": "pack_objects_into_box_random",
+    "harbor_name": "backdrivelabs/robodojo-pack-objects-into-box-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 1300,
+    "instruction": "Place all the objects into the box with their front sides facing left.",
+    "static_instruction": true
+  },
+  {
+    "task": "pick_from_conveyor_by_image",
+    "harbor_name": "backdrivelabs/robodojo-pick-from-conveyor-by-image",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "Lift the basket more than 8 cm, identify the target object on the conveyor according to the image on the board, pick it up, and place it into the basket.",
+    "static_instruction": true
+  },
+  {
+    "task": "play_Xylophone",
+    "harbor_name": "backdrivelabs/robodojo-play-xylophone",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 500,
+    "instruction": "Pick up the mallet and strike all xylophone keys from left to right.",
+    "static_instruction": true
+  },
+  {
+    "task": "play_stacking_toy",
+    "harbor_name": "backdrivelabs/robodojo-play-stacking-toy",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1200,
+    "instruction": "Place all stacking toy pieces onto the correct pegs.",
+    "static_instruction": true
+  },
+  {
+    "task": "play_tic_tac_toe",
+    "harbor_name": "backdrivelabs/robodojo-play-tic-tac-toe",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 1100,
+    "instruction": "Play tic-tac-toe as the first player and fill the board with the opponent.",
+    "static_instruction": true
+  },
+  {
+    "task": "plug_in_charger",
+    "harbor_name": "backdrivelabs/robodojo-plug-in-charger",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 400,
+    "instruction": "Plug the charger into the power strip.",
+    "static_instruction": true
+  },
+  {
+    "task": "pour_balls_into_vase",
+    "harbor_name": "backdrivelabs/robodojo-pour-balls-into-vase",
+    "dimension": "precision",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 600,
+    "instruction": "Pour all the balls from the cup into the vase.",
+    "static_instruction": true
+  },
+  {
+    "task": "pour_by_language",
+    "harbor_name": "backdrivelabs/robodojo-pour-by-language",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 800,
+    "instruction": "The instruction is generated per episode; see `obs[\"instruction\"]`.",
+    "static_instruction": false
+  },
+  {
+    "task": "pour_liquid_into_cup",
+    "harbor_name": "backdrivelabs/robodojo-pour-liquid-into-cup",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 400,
+    "instruction": "Pour the liquid from the bottle into the cup.",
+    "static_instruction": true
+  },
+  {
+    "task": "pour_liquid_into_cup_random",
+    "harbor_name": "backdrivelabs/robodojo-pour-liquid-into-cup-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 400,
+    "instruction": "Pour the liquid from the bottle into the cup.",
+    "static_instruction": true
+  },
+  {
+    "task": "press_by_number",
+    "harbor_name": "backdrivelabs/robodojo-press-by-number",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "The robot presses each red button as many times as its card shows, left first, tapping blue to confirm each count. After the second confirmation, it returns both arms to their starting positions.",
+    "static_instruction": true
+  },
+  {
+    "task": "push_T",
+    "harbor_name": "backdrivelabs/robodojo-push-t",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 600,
+    "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad.",
+    "static_instruction": true
+  },
+  {
+    "task": "push_T_random",
+    "harbor_name": "backdrivelabs/robodojo-push-t-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 600,
+    "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad.",
+    "static_instruction": true
+  },
+  {
+    "task": "put_bottles_into_dustbin",
+    "harbor_name": "backdrivelabs/robodojo-put-bottles-into-dustbin",
+    "dimension": "long-horizon",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "Pick up the bottles and throw them into the dustbin, using handover when needed.",
+    "static_instruction": true
+  },
+  {
+    "task": "solve_equation",
+    "harbor_name": "backdrivelabs/robodojo-solve-equation",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 300,
+    "instruction": "Complete the equation by selecting the correct missing number or operator and placing it on the pad, then reset the robot arm.",
+    "static_instruction": true
+  },
+  {
+    "task": "sort_nesting_dolls_by_size",
+    "harbor_name": "backdrivelabs/robodojo-sort-nesting-dolls-by-size",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 1050,
+    "instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+    "static_instruction": true
+  },
+  {
+    "task": "sort_nesting_dolls_by_size_random",
+    "harbor_name": "backdrivelabs/robodojo-sort-nesting-dolls-by-size-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 1050,
+    "instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+    "static_instruction": true
+  },
+  {
+    "task": "stack_blocks",
+    "harbor_name": "backdrivelabs/robodojo-stack-blocks",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 550,
+    "instruction": "Stack the three blocks with different textures.",
+    "static_instruction": true
+  },
+  {
+    "task": "stack_blocks_by_language",
+    "harbor_name": "backdrivelabs/robodojo-stack-blocks-by-language",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 400,
+    "instruction": "The instruction is generated per episode; see `obs[\"instruction\"]`.",
+    "static_instruction": false
+  },
+  {
+    "task": "stack_blocks_random",
+    "harbor_name": "backdrivelabs/robodojo-stack-blocks-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 550,
+    "instruction": "Stack the three blocks with different textures.",
+    "static_instruction": true
+  },
+  {
+    "task": "stack_bowls",
+    "harbor_name": "backdrivelabs/robodojo-stack-bowls",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Stack the three bowls together.",
+    "static_instruction": true
+  },
+  {
+    "task": "stack_bowls_random",
+    "harbor_name": "backdrivelabs/robodojo-stack-bowls-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Stack the three bowls together.",
+    "static_instruction": true
+  },
+  {
+    "task": "store_laptop_and_headphones",
+    "harbor_name": "backdrivelabs/robodojo-store-laptop-and-headphones",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",
+    "static_instruction": true
+  },
+  {
+    "task": "store_laptop_and_headphones_random",
+    "harbor_name": "backdrivelabs/robodojo-store-laptop-and-headphones-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 800,
+    "instruction": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",
+    "static_instruction": true
+  },
+  {
+    "task": "store_tools_in_toolbox",
+    "harbor_name": "backdrivelabs/robodojo-store-tools-in-toolbox",
+    "dimension": "open",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 900,
+    "instruction": "Place each tool into its matching position in the toolbox, then reset the robot arm.",
+    "static_instruction": true
+  },
+  {
+    "task": "swap_T",
+    "harbor_name": "backdrivelabs/robodojo-swap-t",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 400,
+    "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",
+    "static_instruction": true
+  },
+  {
+    "task": "swap_blocks",
+    "harbor_name": "backdrivelabs/robodojo-swap-blocks",
+    "dimension": "memory",
+    "variant": "base",
+    "episodes": 50,
+    "step_limit": 700,
+    "instruction": "Swap the two blocks using the empty mat, pressing the button after each move.",
+    "static_instruction": true
+  },
+  {
+    "task": "sweep_blocks",
+    "harbor_name": "backdrivelabs/robodojo-sweep-blocks",
+    "dimension": "generalization",
+    "variant": "base",
+    "episodes": 25,
+    "step_limit": 1000,
+    "instruction": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",
+    "static_instruction": true
+  },
+  {
+    "task": "sweep_blocks_random",
+    "harbor_name": "backdrivelabs/robodojo-sweep-blocks-random",
+    "dimension": "generalization",
+    "variant": "random",
+    "episodes": 25,
+    "step_limit": 1000,
+    "instruction": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the objects.",
+    "static_instruction": true
+  }
+]

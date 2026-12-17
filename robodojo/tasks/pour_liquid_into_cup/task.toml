@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robodojo-pour-liquid-into-cup"
+description = "RoboDojo `pour_liquid_into_cup`: write a bimanual robot policy that solves the task in Isaac Sim. Pour the liquid from the bottle into the cup."
+keywords = ["robotics", "manipulation", "simulation", "isaac-sim", "robodojo", "generalization"]
+
+[metadata]
+benchmark = "RoboDojo"
+robodojo_task = "pour_liquid_into_cup"
+robodojo_commit = "d419d611ff7c5541be986c43e63420fa70e792c8"
+dimension = "generalization"
+variant = "base"
+robot_config = "dual_x5"
+scene_config = "default"
+data_source = "teleop"
+step_limit = 400
+native_eval_episodes = 25
+source = "https://github.com/RoboDojo-Benchmark/RoboDojo"
+paper = "https://arxiv.org/abs/2607.04434"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 7800
+
+[verifier.env]
+ROBODOJO_TASK = "pour_liquid_into_cup"
+ROBODOJO_EVAL_NUM = "25"
+ROBODOJO_SEED = "0"
+ROBODOJO_REWARD_METRIC = "success_rate"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 307200
+gpus = 1

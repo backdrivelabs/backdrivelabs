@@ -1,0 +1,13 @@
+# backdrivelabs
+
+Robot learning environments packaged as [Harbor](https://harborframework.com) tasks.
+
+| Environment | What it is | Tasks | Status |
+| :-- | :-- | :-- | :-- |
+| [`robodojo/`](robodojo/README.md) | [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) simulation benchmark: a coding agent writes a bimanual manipulation policy, scored by success rate in Isaac Sim | 54 | Untested |
+
+Each environment directory holds a `tasks/` folder of Harbor tasks (`task.toml`, `instruction.md`, `environment/`, `tests/`, `solution/`) and a README covering how to build, run and publish it.
+
+## License
+
+Apache 2.0, see [LICENSE](LICENSE). Upstream benchmarks keep their own licenses.

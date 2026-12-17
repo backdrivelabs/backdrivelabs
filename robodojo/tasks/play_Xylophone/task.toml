@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robodojo-play-xylophone"
+description = "RoboDojo `play_Xylophone`: write a bimanual robot policy that solves the task in Isaac Sim. Pick up the mallet and strike all xylophone keys from left to right."
+keywords = ["robotics", "manipulation", "simulation", "isaac-sim", "robodojo", "precision"]
+
+[metadata]
+benchmark = "RoboDojo"
+robodojo_task = "play_Xylophone"
+robodojo_commit = "d419d611ff7c5541be986c43e63420fa70e792c8"
+dimension = "precision"
+variant = "base"
+robot_config = "dual_x5"
+scene_config = "default"
+data_source = "datagen"
+step_limit = 500
+native_eval_episodes = 50
+source = "https://github.com/RoboDojo-Benchmark/RoboDojo"
+paper = "https://arxiv.org/abs/2607.04434"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 13800
+
+[verifier.env]
+ROBODOJO_TASK = "play_Xylophone"
+ROBODOJO_EVAL_NUM = "50"
+ROBODOJO_SEED = "0"
+ROBODOJO_REWARD_METRIC = "success_rate"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 307200
+gpus = 1

@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robodojo-store-laptop-and-headphones-random"
+description = "RoboDojo `store_laptop_and_headphones_random`: write a bimanual robot policy that solves the task in Isaac Sim. Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand."
+keywords = ["robotics", "manipulation", "simulation", "isaac-sim", "robodojo", "generalization"]
+
+[metadata]
+benchmark = "RoboDojo"
+robodojo_task = "store_laptop_and_headphones_random"
+robodojo_commit = "d419d611ff7c5541be986c43e63420fa70e792c8"
+dimension = "generalization"
+variant = "random"
+robot_config = "dual_x5"
+scene_config = "default"
+data_source = "teleop"
+step_limit = 800
+native_eval_episodes = 25
+source = "https://github.com/RoboDojo-Benchmark/RoboDojo"
+paper = "https://arxiv.org/abs/2607.04434"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 7800
+
+[verifier.env]
+ROBODOJO_TASK = "store_laptop_and_headphones_random"
+ROBODOJO_EVAL_NUM = "25"
+ROBODOJO_SEED = "0"
+ROBODOJO_REWARD_METRIC = "success_rate"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 307200
+gpus = 1

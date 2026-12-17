@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robodojo-make-kong"
+description = "RoboDojo `make_kong`: write a bimanual robot policy that solves the task in Isaac Sim. Wait for the opponent to discard a tile, then declare a kong with the matching tiles."
+keywords = ["robotics", "manipulation", "simulation", "isaac-sim", "robodojo", "long-horizon"]
+
+[metadata]
+benchmark = "RoboDojo"
+robodojo_task = "make_kong"
+robodojo_commit = "d419d611ff7c5541be986c43e63420fa70e792c8"
+dimension = "long-horizon"
+variant = "base"
+robot_config = "dual_x5_and_franka_competition"
+scene_config = "default"
+data_source = "datagen"
+step_limit = 600
+native_eval_episodes = 50
+source = "https://github.com/RoboDojo-Benchmark/RoboDojo"
+paper = "https://arxiv.org/abs/2607.04434"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 13800
+
+[verifier.env]
+ROBODOJO_TASK = "make_kong"
+ROBODOJO_EVAL_NUM = "50"
+ROBODOJO_SEED = "0"
+ROBODOJO_REWARD_METRIC = "success_rate"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 65536
+storage_mb = 307200
+gpus = 1
