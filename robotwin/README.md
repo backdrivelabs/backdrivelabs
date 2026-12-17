@@ -1,5 +1,7 @@
 # RoboTwin 2.0 for Harbor
 
+Published on Harbor Hub as [`backdrivelabs/robotwin`](https://hub.harborframework.com/datasets/backdrivelabs/robotwin).
+
 [RoboTwin 2.0](https://github.com/RoboTwin-Platform/RoboTwin) is a bimanual manipulation benchmark built on the SAPIEN simulator ([paper](https://arxiv.org/abs/2506.18088)). This directory packages its 50 tasks as [Harbor](https://harborframework.com) tasks, each in the benchmark's two evaluation settings, for 100 Harbor tasks in total.
 
 > **Status: untested.** Everything here was written from the RoboTwin source and the Harbor and XPolicyLab docs, without a GPU machine to run it on. The task format, generator and reward script have been checked locally; the Docker image has never been built and no evaluation has been run end to end. Expect to fix things on first contact. The known gaps are listed at the bottom.
@@ -25,6 +27,7 @@ The two settings are separate tasks:
 robotwin/
   generate.py        regenerates tasks/ from a RoboTwin checkout
   tasks.json         index of the generated tasks
+  dataset.toml       Harbor dataset manifest (task names and digests)
   template/          files shared by every task (copied into each one)
   base/              shared Docker base image (Dockerfile + build.sh)
   tasks/<task>[_randomized]/
@@ -56,13 +59,12 @@ robotwin/
    harbor run -p robotwin/tasks/stack_bowls_two -a oracle
    ```
 
-3. **Publish** to the Harbor registry:
+3. **Publish** to the Harbor registry. `dataset.toml` lists every task with its digest; after regenerating tasks, refresh it with `harbor sync robotwin`. Tasks are published first because Harbor only auto-publishes task folders that sit directly beside `dataset.toml`:
 
    ```bash
    harbor auth login
-   harbor dataset init backdrivelabs/robotwin
-   harbor dataset add robotwin/tasks/*
-   harbor publish robotwin --public
+   harbor publish robotwin/tasks --public
+   harbor publish robotwin --no-tasks --public
    ```
 
 To regenerate the tasks, for example after bumping the pinned commit in `generate.py`, `base/build.sh` and `base/Dockerfile`:
@@ -86,7 +88,6 @@ python3 robotwin/generate.py --robotwin-root /path/to/RoboTwin
 - **Anti-cheating is partial.** The verifier checksums the simulator source and moves earlier results aside, but the agent's policy server runs as root in the same container as the simulator, so it could still write a result file or read simulator state. A separate verifier container would close this.
 - **Agents see the evaluation seeds.** The verifier uses seed 0, the same seed the agent can run locally, so a policy can overfit to those scenes.
 - **Action profile is taken from the RoboTwin README.** The verifier passes `arx_x5` as the XPolicyLab action profile, which the README says matches the default `aloha-agilex` layout, and uses joint control. Neither was checked against XPolicyLab's code.
-- **No `dataset.toml`.** The Harbor docs do not give its schema, so it is left to `harbor dataset init` and `harbor dataset add`.
 - **Resource numbers are guesses.** `task.toml` asks for 1 GPU, 8 CPUs, 32 GB RAM and 100 GB disk, and the verifier timeout scales with the task's step limit.
 
 ## Credits

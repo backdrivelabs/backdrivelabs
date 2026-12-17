@@ -1,5 +1,7 @@
 # RoboDojo for Harbor
 
+Published on Harbor Hub as [`backdrivelabs/robodojo`](https://hub.harborframework.com/datasets/backdrivelabs/robodojo).
+
 [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) is a sim-and-real benchmark for robot manipulation policies, built on Isaac Sim 5.1 and IsaacLab ([paper](https://arxiv.org/abs/2607.04434)). This directory packages its 54 runnable simulation tasks (42 base tasks plus 12 `_random` generalization variants) as [Harbor](https://harborframework.com) tasks.
 
 > **Status: untested.** Everything here was written from the RoboDojo source and the Harbor and XPolicyLab docs, without a GPU machine to run it on. The task format, generator and reward script have been checked locally; the Docker images have never been built and no evaluation has been run end to end. Expect to fix things on first contact. The known gaps are listed at the bottom.
@@ -18,6 +20,7 @@ Each task puts a coding agent in a container with the simulator and asks it to w
 robodojo/
   generate.py        regenerates tasks/ from a RoboDojo checkout
   tasks.json         index of the generated tasks
+  dataset.toml       Harbor dataset manifest (task names and digests)
   template/          files shared by every task (copied into each one)
   base/              shared Docker base image (Dockerfile + build.sh)
   tasks/<task>/      one Harbor task per RoboDojo task
@@ -50,13 +53,12 @@ robodojo/
    harbor run -p robodojo/tasks/stack_bowls -a oracle
    ```
 
-3. **Publish** to the Harbor registry:
+3. **Publish** to the Harbor registry. `dataset.toml` lists every task with its digest; after regenerating tasks, refresh it with `harbor sync robodojo`. Tasks are published first because Harbor only auto-publishes task folders that sit directly beside `dataset.toml`:
 
    ```bash
    harbor auth login
-   harbor dataset init backdrivelabs/robodojo
-   harbor dataset add robodojo/tasks/*
-   harbor publish robodojo --public
+   harbor publish robodojo/tasks --public
+   harbor publish robodojo --no-tasks --public
    ```
 
 To regenerate the tasks, for example after bumping the pinned commit in `generate.py` and `base/build.sh`:
@@ -88,7 +90,6 @@ The generator only parses the RoboDojo source; it does not import or run it.
 - **Anti-cheating is partial.** The verifier checks the simulator source against checksums and replaces `deploy.py` with a trusted copy, but the agent's policy server runs as root in the same container as the simulator, and the XPolicyLab submodule and installed packages are not checksummed. A separate verifier container would close this.
 - **Agents see the evaluation layouts.** The verifier uses seed 0, the same seed the agent can run locally, so a policy can overfit to those layouts.
 - **Three tasks have run-time instructions.** `classify_objects_by_language`, `pour_by_language` and `stack_blocks_by_language` build their instruction from the scene, so their `instruction.md` points at `obs["instruction"]` rather than quoting it.
-- **No `dataset.toml`.** The Harbor docs do not give its schema, so it is left to `harbor dataset init` and `harbor dataset add`.
 - **Resource numbers are guesses.** `task.toml` asks for 1 GPU, 16 CPUs, 64 GB RAM and 300 GB disk, and budgets about 4 minutes per evaluation episode.
 
 ## Credits

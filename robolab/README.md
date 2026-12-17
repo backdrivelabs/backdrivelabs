@@ -1,5 +1,7 @@
 # RoboLab for Harbor
 
+Published on Harbor Hub as [`backdrivelabs/robolab`](https://hub.harborframework.com/datasets/backdrivelabs/robolab).
+
 [RoboLab](https://github.com/NVlabs/RoboLab) is NVIDIA's simulation benchmark for generalist robot manipulation policies, built on Isaac Lab ([paper](https://arxiv.org/abs/2604.09860)). This directory packages its 120 benchmark tasks (RoboLab-120) as [Harbor](https://harborframework.com) tasks.
 
 > **Status: untested.** Everything here was written from the RoboLab source and docs and the Harbor docs, without a GPU machine to run it on. The task format, generator and reward script have been checked locally; the Docker image has never been built, and the policy server, client and runner in `template/tests/harness/` have only been syntax-checked. Expect to fix things on first contact. The known gaps are listed at the bottom.
@@ -30,6 +32,7 @@ The wire format is the MsgPack-with-NumPy encoding RoboLab already uses for its 
 robolab/
   generate.py        regenerates tasks/ from a RoboLab checkout
   tasks.json         index of the generated tasks
+  dataset.toml       Harbor dataset manifest (task names and digests)
   template/          files shared by every task (copied into each one)
   base/              shared Docker base image (Dockerfile, build.sh, policy scaffold)
   tasks/<TaskName>/
@@ -62,13 +65,12 @@ robolab/
    harbor run -p robolab/tasks/BananaInBowlTask -a oracle
    ```
 
-3. **Publish** to the Harbor registry:
+3. **Publish** to the Harbor registry. `dataset.toml` lists every task with its digest; after regenerating tasks, refresh it with `harbor sync robolab`. Tasks are published first because Harbor only auto-publishes task folders that sit directly beside `dataset.toml`:
 
    ```bash
    harbor auth login
-   harbor dataset init backdrivelabs/robolab
-   harbor dataset add robolab/tasks/*
-   harbor publish robolab --public
+   harbor publish robolab/tasks --public
+   harbor publish robolab --no-tasks --public
    ```
 
 To regenerate the tasks, for example after bumping the pinned commit in `generate.py`, `base/build.sh` and `base/Dockerfile`:
@@ -97,7 +99,6 @@ python3 robolab/generate.py --robolab-root /path/to/RoboLab
 - **Episodes may be near-identical.** By default every episode starts from the same object layout, so a deterministic policy will score close to 0 or 1. Set `ROBOLAB_INIT_POSE_NOISE` (for example `"0.1"`) under `[verifier.env]` to randomize starting poses with RoboLab's `--init-pose-noise`.
 - **Only the default instruction is used.** Tasks also define `vague` and `specific` phrasings, which these tasks do not evaluate.
 - **Anti-cheating is partial.** The verifier checksums the RoboLab package and keeps the agent's policy in a separate process with no simulator state, but that process still runs as root in the same container, and Isaac Lab itself is not checksummed. A separate verifier container would close this.
-- **No `dataset.toml`.** The Harbor docs do not give its schema, so it is left to `harbor dataset init` and `harbor dataset add`.
 - **Resource numbers are guesses.** `task.toml` asks for 1 GPU, 16 CPUs, 64 GB RAM and 100 GB disk. RoboLab recommends 48 GB or more of GPU memory; lower `ROBOLAB_NUM_ENVS` and raise `ROBOLAB_NUM_RUNS` on smaller GPUs.
 
 ## Credits

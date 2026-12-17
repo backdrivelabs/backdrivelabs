@@ -1,0 +1,227 @@
+# Dataset manifest for backdrivelabs/robodojo
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "backdrivelabs/robodojo"
+version = "1.0.0"
+description = "RoboDojo simulation benchmark as Harbor tasks: a coding agent writes a bimanual manipulation policy, scored by success rate in Isaac Sim."
+authors = []
+keywords = []
+
+[[tasks]]
+name = "backdrivelabs/robodojo-align-blocks"
+digest = "sha256:b1ab6c1712fc6ed388e029f1c3bc8ef96600a2f7b46f5affce978def03a42c79"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-arrange-largest-number"
+digest = "sha256:5da6072626c01c9541f8ee123b37ee420567d3863f379c290c08989256ed8a82"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-arrange-largest-number-random"
+digest = "sha256:f71ff471d7bda42a0a950831e40491cb93a1b3ac92493b6f902c8325eab4c202"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-build-tower"
+digest = "sha256:123c04d9ff339364f860d9174e3b62918d9cb7a67b9ade73fb1537bc6a460f89"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-classify-objects"
+digest = "sha256:3c182623f8127cf7c8ab1c839edbf2da23759c1ea8253f75ec25ab42bf806941"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-classify-objects-by-language"
+digest = "sha256:2308e03755893bdfbc52567a162605e3de94525f6cf4d09c51bb2d9644d4dcf4"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-cover-blocks"
+digest = "sha256:eb1e41547aae4f56b71b657f256e54ad9296ffdfc2fffbc9c8791fa0c290ab44"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-deposit-coin"
+digest = "sha256:f6a3e8d4f70230f7cfd0fd2d102e55d257ebdf9cb19f715722323cf330f421b4"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-fasten-screws"
+digest = "sha256:a4156e8126be28aacda346d978faa6918e21502038d96a410837605f52aeb981"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-fill-egg-holder"
+digest = "sha256:1b0fc73c2100dd660f3c6e21057ac8e5a7369c0c3a4cd55bbf87e2a4e4ef03ca"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-fill-pen-holder"
+digest = "sha256:168c149196729e5081fdcb21e3b64e65d5d683fe730014e2e851e63f39f5a12d"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-fold-clothes"
+digest = "sha256:03179e7344b2fdbbd5b7c1f52778fc5e9896fc2480c05b9f64721b63a59b958a"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-fold-clothes-random"
+digest = "sha256:7051fe6646380efa9a4788565eec082137f6bec0c6fc74f81fdea01ef7b60516"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-general-pickup"
+digest = "sha256:ed1b86250de07a225fad2845164cb3dec3c38dd854e1ff0f1a44fdf4360c392d"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-hang-mugs"
+digest = "sha256:1c39c7383f25d1d2542584cc3633670ec29cf675f09cb6cce2e5df943ad79bd9"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-hang-mugs-random"
+digest = "sha256:37209bd64bdaaff247f4f20fb7c03611a57483a1ea3bc1e261d660ef908b85d5"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-imitate-sorting-sequence"
+digest = "sha256:739b31134390c0ea979b255de77ea45302bbf6675bffc08f6c574674c9eeafab"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-insert-key"
+digest = "sha256:13da00f3f8e165d86ad95e6892967440534b9879770fe9d7aef93c14ba5f5a08"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-insert-tubes"
+digest = "sha256:db843ffcbf44875dba1509d8b4c0ea3bf33bcdf117772a5b5a5a6880579f1f11"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-make-kong"
+digest = "sha256:99531d479e7296a6d97afcb67965ca00acddb47c83ccd7bb1b2575ec9c28c143"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-make-toast"
+digest = "sha256:6873e38e7e1ef54b6369c05cf3893f50fdb91fc513799e45f3daa189bc037d4a"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-make-toast-random"
+digest = "sha256:c78ae22093894b8a08a0d10019e00dcddeac91ff100f62aede33890898c6f679"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-match-and-pick-from-conveyor"
+digest = "sha256:ba0d5477ad6b1cb59f50767d2ae40b62f2170befb3879a353a635ad07dd78f12"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-organize-table"
+digest = "sha256:a7eb89ef8e6c6261f59793d9824e3d4dd310c985328a6b55e5047aa9e0c521d6"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pack-objects-into-box"
+digest = "sha256:b4cc6c93efd90e9b87fdb7421923120b99633c1a6d01f671f1e020543683def5"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pack-objects-into-box-random"
+digest = "sha256:ff410248dc381ecd1deb4598a961e674809c5fdf3fe823fca27fa492dbb5d008"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pick-from-conveyor-by-image"
+digest = "sha256:f7f951bd976f8e7bce4e0b8803aa1ec587d01c4ffba79d775eb3c219ac69376f"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-play-xylophone"
+digest = "sha256:d9d0afa92d2f0ca813ac220d8aec2b42b9ba85d0fd1d3b46c87ff57914fcbc7d"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-play-stacking-toy"
+digest = "sha256:ff3bc4567b61cc72b3494efd3c9711d3c10da1a8441775c5fd31469a61135616"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-play-tic-tac-toe"
+digest = "sha256:8919e7113800132ff0a012b98f8e6ae0497f37490b65fed40977849cc0663776"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-plug-in-charger"
+digest = "sha256:40d271b2a502f10c1f83bfeb8bd2df9b96b82c78ab94fe3a1fdc90df16f5baf5"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pour-balls-into-vase"
+digest = "sha256:4f875ea45cc856b8e768bdf6db9790ae1cd16f03b9ec1747c3d41d459a3b00ec"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pour-by-language"
+digest = "sha256:1a521434d743bf6fde62c3d81924f095d54f51d3d780451cb7bd77badfa774af"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pour-liquid-into-cup"
+digest = "sha256:e8ca6bee0a14ce67269dc25bbd4f5fcf45944a641b4ef91df1a9830591ec2e47"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-pour-liquid-into-cup-random"
+digest = "sha256:dd03ec7e77705293015b2e0032bf6db87409104a320978fb72e3e28c2826da25"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-press-by-number"
+digest = "sha256:ccdc7d096f5b8bd0c10f324720ef0515a0c6c84daf6762fda1047189364a3dee"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-push-t"
+digest = "sha256:1bb581540a3c6bc1b4ddad08b3092256aeccc73ccc5d466334fa029896a0cdf5"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-push-t-random"
+digest = "sha256:503c3bed01193f63331d742092b7df6fd43351957f31be4b0ee09e21dead1bfb"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-put-bottles-into-dustbin"
+digest = "sha256:c02f2a1489ae7de6924ae24b2ac59f9a7a138f5ef59eaca2d020b731be372261"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-solve-equation"
+digest = "sha256:ab2c58222055a9663439f68c6e0ecb8a29141f6baee91ad1846efbce1176354b"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-sort-nesting-dolls-by-size"
+digest = "sha256:a05412760b35e19d400de674307abb591b4958d2a292337c56dbabefcc42a59a"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-sort-nesting-dolls-by-size-random"
+digest = "sha256:db1deb601375839b3cb74a12c5fa01f4f1542c17378cc733501b09e47474cd47"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-stack-blocks"
+digest = "sha256:d9f0a6dfa509ca790216360ebea89c1c921df58e8524fd58619a1e5bf5d16e58"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-stack-blocks-by-language"
+digest = "sha256:4ff85006a1157c009bdc7b1240182077200836976fcbbb823e17096cbe9a4252"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-stack-blocks-random"
+digest = "sha256:6339735f2c9314689b998b71691223337fbeaecd5aac25c3a4cfe1b83aa948df"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-stack-bowls"
+digest = "sha256:cde4a8e3704171a288beb6ba08973207ca76534369866873ef09cf095accf229"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-stack-bowls-random"
+digest = "sha256:f55ca1ac9741d3dad9c0859737965acc7ee6609f1d2736d80ef82b0e2e75b005"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-store-laptop-and-headphones"
+digest = "sha256:950f56108c547cd5be2100ad9a390f032d71f557b502566613ebcca975d6c5f8"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-store-laptop-and-headphones-random"
+digest = "sha256:986f595a3d3e702f8824d7c46fa0540ec55c2ef9dfc4d66b7746ec6116653c87"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-store-tools-in-toolbox"
+digest = "sha256:98cfe68c64fe7aa1eb1a683f9a942624e1252430fb79a9239dbe54d43ee540d7"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-swap-t"
+digest = "sha256:bcb3b39fbe24786199305e2ed2a6b47aba5d97355171fb550dcfcc291129ec26"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-swap-blocks"
+digest = "sha256:6a3ec5017e4fe02a81dfe9a1200a1200ffe509d42dc6b709b462bbe6e901f28c"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-sweep-blocks"
+digest = "sha256:bf1f96843ac9e6aa80f9c4d588e73c8f9dcecc815f837991bb2cd4d852a30165"
+
+[[tasks]]
+name = "backdrivelabs/robodojo-sweep-blocks-random"
+digest = "sha256:8af5f22ae4499bfde3699ffe2226411d42d397892231b5016f5838c6fe22d1a6"
+

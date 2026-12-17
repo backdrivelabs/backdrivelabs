@@ -1,0 +1,411 @@
+# Dataset manifest for backdrivelabs/robotwin
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "backdrivelabs/robotwin"
+version = "1.0.0"
+description = "RoboTwin 2.0 simulation benchmark as Harbor tasks: a coding agent writes a bimanual manipulation policy, scored by success rate in SAPIEN, in clean and domain-randomized settings."
+authors = []
+keywords = []
+
+[[tasks]]
+name = "backdrivelabs/robotwin-adjust-bottle"
+digest = "sha256:58fc7ae72561583a713a6f51385828c52cfd256468c5686ee0cca2426af18a21"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-adjust-bottle-randomized"
+digest = "sha256:a539e7d2ea04e80f52b8898a46f446be9e4bf80502b01e2b51151c46835832ff"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-beat-block-hammer"
+digest = "sha256:568d1a14a21855a3639573737fb65565d97511343c63996910a0f6ad07412edd"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-beat-block-hammer-randomized"
+digest = "sha256:945835f49f5f98f01a073dda641a0c86d58539df90898ed2111d0b740f43f2d1"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-blocks-ranking-rgb"
+digest = "sha256:800db4b236bca685576723dafd585c868c2f8191c12b4bd2a90846fa9a236b50"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-blocks-ranking-rgb-randomized"
+digest = "sha256:578299e1aea83b1191320e39a19e5b8cb74ecbf7ce1c3591e650b3d570476702"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-blocks-ranking-size"
+digest = "sha256:1f2b4f660f88dc329b86f71d2ce1a671f745abdbcc62ce1ef256509205e5baaa"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-blocks-ranking-size-randomized"
+digest = "sha256:b7512d197af15140a1fc98f1941f0161a054837d059e39312352b0ac33ec6290"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-click-alarmclock"
+digest = "sha256:054db02d570ac2a93e471ade95f4d78f4264361b0ecf2d4a33f3167f44e6f918"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-click-alarmclock-randomized"
+digest = "sha256:42776e5d7371a363c04f53ae0a3c09dd7282f0e4411ebf38c38e5b31d1974049"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-click-bell"
+digest = "sha256:8505e2e787617f3ee2de9b644fc5819c41e064826b289cdd8cfeca4f1850e5e1"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-click-bell-randomized"
+digest = "sha256:a49105f003c765723e13e3eb4436734da06b67ed26dfad9db01d616c83f887f5"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-dump-bin-bigbin"
+digest = "sha256:50147c1db75fbdbe676218c1313d8be9a3e3e7413428bf2cf3cf8b790ab2f9b4"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-dump-bin-bigbin-randomized"
+digest = "sha256:7647951fa4a3f915bafdcd217be4a86f367b17cd5ee1ae6e1ebebbfdaf7b86ed"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-grab-roller"
+digest = "sha256:b2d5ccea760cfdb56a0f1974d7b7520cc0f0ef2c9bde35010196504e22928703"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-grab-roller-randomized"
+digest = "sha256:24fb6f9753de81fd90c13673ebfe92c1b15853219204c11a51ef7ba285e82886"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-handover-block"
+digest = "sha256:89f85e001f48fc74fbd80a1bcbb65fb1dc2fda3b2fa115ec6846103747d49a41"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-handover-block-randomized"
+digest = "sha256:8cd1f5c92fdd685be437f79bc29ece80c5b7805d926b5961e38332a930555d1e"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-handover-mic"
+digest = "sha256:ae8edfaff529fbfc1052b683fb0e2cc23d33e5452b257b15ed8c3e7c163ff291"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-handover-mic-randomized"
+digest = "sha256:71d9e1de7218a331655ee8e243b26811794efdaf07bc9571b5b4fdfe9332492d"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-hanging-mug"
+digest = "sha256:61da0f220a9ef22156dd75f34fea2b8468ca68e0b0d95b2242d4778a9302a86c"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-hanging-mug-randomized"
+digest = "sha256:5201cfcda6bbb765ea89014c335a21173901c119448ad73d7becde47d8772284"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-lift-pot"
+digest = "sha256:6de9cd83af80141596e99bd07e44476e8fe99bd2104fc5aa6a069a35d2a8c999"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-lift-pot-randomized"
+digest = "sha256:6f0b6e6c9a527112d44b286e180042810885323670136d16a09c2399345f156f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-can-pot"
+digest = "sha256:43147eb7c8a865e8fb1ffceb2c1858dd68fb660c644d617917f5cd33f03ef2d3"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-can-pot-randomized"
+digest = "sha256:de417ed613adbcac6304aa03b029d7e5fce9b502cf01bd6d74a49fe458d37763"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-pillbottle-pad"
+digest = "sha256:b58adf0c8f7ab6baef5cd295b317f3bf5af2ad89b1b96a66e755b62ff81f63ea"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-pillbottle-pad-randomized"
+digest = "sha256:501c7d1582152f14785f1bb367967a8ebb24bb6b0b1b5ae6498774663c1ca2c9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-playingcard-away"
+digest = "sha256:8b35bd522192cd0f0caafe034ec9276fab9c862a242c0444f4d01aded58f9a9d"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-playingcard-away-randomized"
+digest = "sha256:025f7e3852e8d88dac6b0af6290d5da6e48cb4ece23806f8b96c70124dfac342"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-stapler-pad"
+digest = "sha256:98878552fed703648d09187e3464349ac9acce4e6dcde701ceb9e4f743259cf9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-move-stapler-pad-randomized"
+digest = "sha256:a4a940ea5a43bf4e6f1ad4f6a438559c24fe4c62735173029b386ffbe7118c9e"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-open-laptop"
+digest = "sha256:a0fec7e80f69de5436defedc6edab27c79fd41e713ccd1a42d7948b7a64e1dd8"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-open-laptop-randomized"
+digest = "sha256:c91f3903f38cc22de4a6e92a535c17aeb9bd817e202d8146b444687f857d0757"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-open-microwave"
+digest = "sha256:4667bdd0290d91e1e5541d3a952fa2f71bcb36376479e00e1824f15d01dfcc9a"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-open-microwave-randomized"
+digest = "sha256:b9558bb01e340c844a79a283872d0da8a729b68e7785f4bb0ad7e4a496cb0523"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-pick-diverse-bottles"
+digest = "sha256:90f446686165b88898ccd839793e58ad7d17b4c276dada016351807f975fa75d"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-pick-diverse-bottles-randomized"
+digest = "sha256:5923872b435aa94c4efe92a70ea051bc7d6129a4d4a49b4fb3a6fb42e380b815"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-pick-dual-bottles"
+digest = "sha256:eb4aca15a17e52d9d8b12d96aff151ddde099d0db4e6bb41dc0455bc44a26fb2"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-pick-dual-bottles-randomized"
+digest = "sha256:2f939ec4a176fb609b21169926d4e56ad7b3f76a95a62a9719beef6c9ee409c0"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-a2b-left"
+digest = "sha256:03dc233fae7e5a339728f9d4fe8284e2964a3316d6de30bf27dc95745e65b3f9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-a2b-left-randomized"
+digest = "sha256:99424fee5dffd192d48b9d239b77782204b0373730836aa2563f30c861a898d7"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-a2b-right"
+digest = "sha256:8f9bf4fb73ec76d7e971784b035a88f751562e4422f4ac75497b4fbd32e6f7bd"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-a2b-right-randomized"
+digest = "sha256:663f12dd73049efda6122e35366ea642657147aad97dc8f4a6396ebe96786210"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-bread-basket"
+digest = "sha256:f0ff9d1c420093cae3d43a557b6ac39a421107780a351c5616e95ce90b94ac07"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-bread-basket-randomized"
+digest = "sha256:8726bffd4f7cb3ebc0b1e16a931056af4002a288e70902b16aaa78282cf85c90"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-bread-skillet"
+digest = "sha256:ece1e076e1ffb9e1e1e036fc25c2a04c2842870ecc5c5e99acc1590bb353845f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-bread-skillet-randomized"
+digest = "sha256:d0bfefd8ea1fe3f241b27b8c8ef1665b72247db08c5dde9b18079826adf7833c"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-burger-fries"
+digest = "sha256:d496401dc674ec341d207c5f9503443236d0f2a52bc86e034ccfeab2af9233fe"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-burger-fries-randomized"
+digest = "sha256:f14af2031eab4ac6ca9358f5a644bacd8232e7ee29786078686884f6cccd6fae"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-can-basket"
+digest = "sha256:8fb92407c416b33091c8cfe6f3749925a1da86b470dc56756cb0b287541c2aea"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-can-basket-randomized"
+digest = "sha256:cf200a279e870a4a3be8fef8c7539f5182a64bb05219fa6e743195e011314db6"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-cans-plasticbox"
+digest = "sha256:81d00c226a2b7e3f12a75961511ed209934ec8d4cba942efefb823e55b0712a7"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-cans-plasticbox-randomized"
+digest = "sha256:14c4213e5281e25d6b67c564ffd2460a512a0db64443e250ffabc2c1ec2d84e9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-container-plate"
+digest = "sha256:af02c8150598b9da66c41d4728add2c5489fa83b9e77749704b199379f268750"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-container-plate-randomized"
+digest = "sha256:4eb50f056a95c700cf2e68b05e3ef29014dbd6143364e8c3d9c37b6d42f84e1f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-dual-shoes"
+digest = "sha256:72eef111a8324dd5947b4f058eebc2b79bb5f3f8d8d32c0c48ddda34aa9296b5"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-dual-shoes-randomized"
+digest = "sha256:ead847b2634f2d12804b5f66d82f6c31b47603d8e38032a07343e8408f7911b0"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-empty-cup"
+digest = "sha256:d3a9ebcc089225f8ab45aeba7a805e168c22602a9280918d33b3cb4654ce0df0"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-empty-cup-randomized"
+digest = "sha256:368ac2a1b7541c8b28fe14397f3786b4102e04639e470f8889cbb1c05693b47f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-fan"
+digest = "sha256:2c282dc279a7c46aab73f1f9c4d9a940aa38d2ed7c0d096bfe096d260d8e5a97"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-fan-randomized"
+digest = "sha256:d863cf18334349dcf0103538f6a768357facec03efd64759a9acc055b6332825"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-mouse-pad"
+digest = "sha256:a6fe4e797dad53d9af8f691fc6909ab3b5a98333e481450d00975aef8a9effe6"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-mouse-pad-randomized"
+digest = "sha256:df9b217653a4471712fe4e661507d7b6927110b1b0a4f9e38972fd2458989b6c"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-basket"
+digest = "sha256:1c89bc4753fc78a365c001210755a4461c7c8f977594bb8353c5c5cd79c900c6"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-basket-randomized"
+digest = "sha256:ea6298c0eeb09f0a90007e19042ecfe27210a6e9e003cc4a01ae7ec43b2ffd34"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-scale"
+digest = "sha256:69fdb5f7fbe702422a6970e638b22becbd2777488cbae89a951444cfc2a42cce"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-scale-randomized"
+digest = "sha256:425bbe26699dc970fec438ff233a9c68242f3791ab31d3defd5f78a9243a8ec4"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-stand"
+digest = "sha256:3d06c48afbc37342710802cd75964849b93e7b1f2c5a0de2820622a3c421f0f7"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-object-stand-randomized"
+digest = "sha256:c74b8b8c782732588e6722a8716c82c31823ccbb148d16079795aa50f4c22d39"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-phone-stand"
+digest = "sha256:9fe0aff8c8000616a3c292453b5989381d183519d3e1f4997673a5ce49ac308d"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-phone-stand-randomized"
+digest = "sha256:d4e49e24d5fa01ac5905e767453b883d933d68e7f0f7dc26552b8cd69e74b7b9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-shoe"
+digest = "sha256:9da7d7da75e3234ffabab4fccc385ebb6e321624cc999a2cd25eee4e61ebd7af"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-place-shoe-randomized"
+digest = "sha256:d80614dd52cf3626ad230b3850ab887ba5d833ca75b402f5950ea2ce61ec4d47"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-press-stapler"
+digest = "sha256:5c1563d5948ac86c746226b8ac7548980aeacdc065dd4e21f8e1761f59d0ae16"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-press-stapler-randomized"
+digest = "sha256:a15097241527317bfdc1660b2c5dd23590f4b4c3cd1e330f3f70947492a3c3a9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-put-bottles-dustbin"
+digest = "sha256:31c95eabe628cca608ef992a02f13ad0b1a0345b7254fc4f513b707a019f3caf"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-put-bottles-dustbin-randomized"
+digest = "sha256:26f1ef10705fc3f833b72b436ee81d59aa7a70a312ddc148185469e6cb5870fb"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-put-object-cabinet"
+digest = "sha256:18f3acc988bf926587360c0932d9ac46c872c1ee6f7858121f78a01492ef38b4"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-put-object-cabinet-randomized"
+digest = "sha256:91ebd83a073268363ad6549899e1690c5f936ad06dcb59c15863be49906d404f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-rotate-qrcode"
+digest = "sha256:042285020ffa39f22aa643b803486b781580a96a0dde01233e9cb9a620fb9983"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-rotate-qrcode-randomized"
+digest = "sha256:4f2405e6fd53ebab9c3726635de4840f71a502b3b34502f6c4cf71c7ce81fc36"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-scan-object"
+digest = "sha256:4b54683651b266faded767fc8c7cd6e4852bfc2720364319a45b773f135ff24f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-scan-object-randomized"
+digest = "sha256:afc9794a4fdee15445f7a6ac49b13ece176d7f0550748241732db174ed3c1ec7"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-shake-bottle"
+digest = "sha256:bc69d4bbd2eea74acae08172a07b74c00f460d6878319200eeb3e50a03ca5753"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-shake-bottle-horizontally"
+digest = "sha256:6a5a3578da94b5d3e157aad8f5cba48c93509d93f58aadf46c35aeb551450c2a"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-shake-bottle-horizontally-randomized"
+digest = "sha256:2118e5d140a19819f418f154c6032d9496647bf9714ee61970bcefa3f2c1d971"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-shake-bottle-randomized"
+digest = "sha256:8f74ab83ec3ce29f6d44bf704d4978b195477053768a7dafefc54066459377d6"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-blocks-three"
+digest = "sha256:d8e3844dd46f7dc3c044f28e2051515016c68294fe3d9846b63feb76df6c5b02"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-blocks-three-randomized"
+digest = "sha256:22da9848d60e92847327d3b238bc9f11b424c20613ff451b6acb44004523de1f"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-blocks-two"
+digest = "sha256:e59ed503b091f018392fb60f40dce60b3cd4f719ad4e83ee2fc64f86bbe704a9"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-blocks-two-randomized"
+digest = "sha256:5b1945130b4b4da5a9944cef5139806289d1783964ea18c16cc65ea711bc0e9e"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-bowls-three"
+digest = "sha256:16895fa3c97f7a11f40134c0b43b5080d122b1d2d7161a4414c689167988dd39"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-bowls-three-randomized"
+digest = "sha256:b6c07e3559dbd2b5dc36fcc1411638452dc75e95b343b638bbb14226524ef4dd"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-bowls-two"
+digest = "sha256:24789219222f564b5ae33c99fae10e168a9b076db16f730ae36a7b68d4324a4c"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stack-bowls-two-randomized"
+digest = "sha256:2a7a735cd54fb1c5a3662fc610c9ff4fe0b0495830e21c2db86f0b52c39e1deb"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stamp-seal"
+digest = "sha256:d24cb9aa6103a25b21edd5c423d189216c756b48d35e10f187cf0e8398db7c7b"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-stamp-seal-randomized"
+digest = "sha256:1d148245230953185825e86ee6e687f7e6047df3fcb4d7965c92769db577a10d"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-turn-switch"
+digest = "sha256:f20cefe53da8769ac92751061e2f0f6292fc3271ea5319fecfb9de73c0d4c945"
+
+[[tasks]]
+name = "backdrivelabs/robotwin-turn-switch-randomized"
+digest = "sha256:f9af01d2062f12ee0a798d524a8797a49f467e59a89b724eede5bc8e66f44515"
+

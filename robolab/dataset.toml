@@ -1,0 +1,491 @@
+# Dataset manifest for backdrivelabs/robolab
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "backdrivelabs/robolab"
+version = "1.0.0"
+description = "RoboLab-120 simulation benchmark as Harbor tasks: a coding agent writes a policy for a Franka arm in the DROID setup, scored by success rate in Isaac Lab."
+authors = []
+keywords = []
+
+[[tasks]]
+name = "backdrivelabs/robolab-animals-in-bin"
+digest = "sha256:4323f2f7345901cb0361cc5e4df18f86ead21c24f9657ed2db2f33b726be3a47"
+
+[[tasks]]
+name = "backdrivelabs/robolab-apple-and-yogurt-in-bowl"
+digest = "sha256:3a34c109a89c4a50d33ef9b3c3244ce8d80cf87124b24760a7522c95183ea785"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bbq-sauce-in-bin"
+digest = "sha256:eee53e8c4209a53572a92daee9c1bf2fc582df87d45dcdfc75bc73b0ad08bb2e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bagels-on-plate"
+digest = "sha256:6774e143d56c44eb98e5d9a270238e3cf0bd12af9ad7dcc2bd121e60d98af802"
+
+[[tasks]]
+name = "backdrivelabs/robolab-banana-in-bowl"
+digest = "sha256:5c22bdf6551f227260c8cdc2275890219fe54a532e56e6c1840dfc973d39a22e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-banana-on-plate"
+digest = "sha256:b85238f5504b556c29b7fee80dd6a0df5578c0987bb8d7f2d791b4f406fb6fb0"
+
+[[tasks]]
+name = "backdrivelabs/robolab-banana-then-rubiks-cube"
+digest = "sha256:d6e46bbbb696e24eb5b7b38daf5da17c90cbac2d73b11ee302f967f585b26666"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bananas-in-bin-one-more"
+digest = "sha256:6c8691c30c2ef14ba754ccc93b522a4e992e0e0e1243241bead90b7d140c2c4f"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bananas-in-bin-three-total"
+digest = "sha256:53a0165db27db210f058991a257b929e1795e811d5a6835f15b9de0d79200778"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bananas-in-crate"
+digest = "sha256:cd2f254b74f5084340fb4236d63d820213e828c4f3a80acbbd668586df396eb1"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bananas-out-of-bin"
+digest = "sha256:55d2762ca03604b87a7813459fba78b3fa3bb00523146bb11671e2045d94dbed"
+
+[[tasks]]
+name = "backdrivelabs/robolab-big-pumpkin-in-bin"
+digest = "sha256:efcac84743a7a08e3495053e29e5566c8a5ddb8c429e37140393d2580125e238"
+
+[[tasks]]
+name = "backdrivelabs/robolab-black-items-in-bin"
+digest = "sha256:c3216de049f1c5a70f87273cb1cd3bed9087d6732edac157b0e37ed6642b7835"
+
+[[tasks]]
+name = "backdrivelabs/robolab-block-stacking-order-agnostic"
+digest = "sha256:a63e665411d2d6905d8a10d14e8d5e9f2a31ff91faada225a35cd6d46ad9c9f1"
+
+[[tasks]]
+name = "backdrivelabs/robolab-block-stacking-specified-order"
+digest = "sha256:6720b19fcd35584d57490baf62405b91bcd57a7634b4a0ac0219731e57d14ea6"
+
+[[tasks]]
+name = "backdrivelabs/robolab-blocks-in-bin"
+digest = "sha256:9465866c7374c97fc38bf3402e5ea17511519aa483dbb1ccedf3c4bb17a4452a"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bowl-in-bin"
+digest = "sha256:ae27005370ada8b6c1125ace6c5f06e1bba4bdcc1ea04ab8e8fd5095d2015dca"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bowl-stacking-left-on-right"
+digest = "sha256:b4348076e031e610720b768f3d442e3846e189e61f26c0c68419f3741d94ade4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-bowl-stacking-right-on-left"
+digest = "sha256:eaf77c7bf7f405a538815043c6ce24b09e53d250d5aea74d576f5012cff2295c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-butter-above-raisin"
+digest = "sha256:e70eac949e774ea850efb93f0972a8ccedd432d13e11b6b88ed03e8870caceab"
+
+[[tasks]]
+name = "backdrivelabs/robolab-canned-food-in-bin"
+digest = "sha256:86d3d69825a556fb2e66f54fab522e8e9a976a1668fcff8c4b37725a291bd922"
+
+[[tasks]]
+name = "backdrivelabs/robolab-clamp-in-right-bin"
+digest = "sha256:355b77a149aadedf2d885c3e4be4fc6be486ab5d7dec8c3e96a546d1e7483c70"
+
+[[tasks]]
+name = "backdrivelabs/robolab-clean-up-toys"
+digest = "sha256:5e018bc9f640a144cfd7e57340b7db97db0449fc91c6d586de89cc0cc4517d6a"
+
+[[tasks]]
+name = "backdrivelabs/robolab-clear-organic-objects"
+digest = "sha256:e52eb19e61bb15027e9c72a4db628bb1ab3da218153e50ed134ed1b4e3ca4848"
+
+[[tasks]]
+name = "backdrivelabs/robolab-clutter-plastic"
+digest = "sha256:22c5ff7d0492c20182e929cd3ca8286cb3f5ce753b89e4448455adcee3a9ecf8"
+
+[[tasks]]
+name = "backdrivelabs/robolab-clutter-pumpkin"
+digest = "sha256:e6041d12cdc7744479d6af881dd14edd2b62bb9902b3a69aaea729e7161a1537"
+
+[[tasks]]
+name = "backdrivelabs/robolab-coffee-pot-in-bin"
+digest = "sha256:18fe71b437fc2aa5f3313bd4ddfe78f92af656b2c74c0c9ec7f011a387fd9cb1"
+
+[[tasks]]
+name = "backdrivelabs/robolab-condiments-in-bin"
+digest = "sha256:72b95bd8197d9bcccea53052ab4654323b56138176d0d7f1eee9d91eacdba3da"
+
+[[tasks]]
+name = "backdrivelabs/robolab-cooking-clear-plate"
+digest = "sha256:50ee3b51695efd511c7c3956a649f1d22f56d8117b90d23b4f12ffc7cbba476b"
+
+[[tasks]]
+name = "backdrivelabs/robolab-cooking-pick-pasta-tool"
+digest = "sha256:c74892d7dd545991c13ad4d6d3e637817117be3bc9754b29d81db635c2929e37"
+
+[[tasks]]
+name = "backdrivelabs/robolab-cubes-and-blocks-in-bin"
+digest = "sha256:3a926fd7dd301874f4b18526ff1791c5d54671670e5a9cfc6ce08a5dc7d4a268"
+
+[[tasks]]
+name = "backdrivelabs/robolab-dishes-in-bin"
+digest = "sha256:29c462f37957fe92457b05e2db5e801a661bf775833b72021d677c7217eb088e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-electronics-in-bin"
+digest = "sha256:bb68f61a2d3036fe386110f8ea7f2f7eb26fce11993a1edae8c29a50d47b420d"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing1-boxes"
+digest = "sha256:6e7a6ae94e257c8c3330bbfd1c298cd634730a995a08b04e130ea8aba3635d61"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing1-cans"
+digest = "sha256:14f04723411be3207c38cb5b2b076e6f221b30446e3f15a9298d06029f35d985"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing2-boxes"
+digest = "sha256:0310480b3cef0acf25ffd873df1d052fb7688a8d12b8085632dcf9dcbff01ca9"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing2-cans"
+digest = "sha256:1ee70d435637c25305b28b4983cb32e4b572573be17036940e2786f455c87918"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing3-boxes"
+digest = "sha256:62bff1e426c45253876fa70c4b3af8b03b8c1ad871631a58260f215f83273b34"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing3-cans"
+digest = "sha256:cacf0615848b6d3c3dfe53d50ca0cefb5c21c3e1164a0ba581f92ab2a9d68dbf"
+
+[[tasks]]
+name = "backdrivelabs/robolab-food-packing-by-color"
+digest = "sha256:5253eaca5adc98929daccf9e2230cfcc56bed2470a4882eaebe3e5114e236a92"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-green-limes-on-plate"
+digest = "sha256:995aa9f648a7f5a38e3c821273f02f14280d5eae9c2e4d9438ac7d55c87a74a9"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-moving-orange-or-lime"
+digest = "sha256:551a38076252303b8f8b3b139f064b215124d66879980114b7378c6361dadec6"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-moving"
+digest = "sha256:55924df6d0bc16f8a701476a12ad8fe69231cffaf9e010d9b3ff1bbf1728b581"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-on-plate3"
+digest = "sha256:312d748e0bb9d177e329f5655756b81568d05906ea0ba22a088411bdabca3e63"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-on-plate"
+digest = "sha256:7c89f77ce2a0cdf368a55a48a3a4b8f82a1f2d1238ed2fe5190ab297890b7264"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-onion"
+digest = "sha256:71db0f886a3b8e41330457a578342bc7463ffd6aa24883c73d9b16fa6376e862"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-onion-to-plate"
+digest = "sha256:f0cb29e345d47a42478f598900ec1a11455c92be671f745076f206dcddfd8ff6"
+
+[[tasks]]
+name = "backdrivelabs/robolab-fruits-oranges-on-plate"
+digest = "sha256:f54114ce48b30a742e442a741d11442e07b90637447c4c3cf04131fcbae862a4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-grab-a-bagel"
+digest = "sha256:7e6c5c064c183bb775eba691972c23db12e33f2cd903b0f555410638264c1c5e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-grab-a-fruit"
+digest = "sha256:f3ea0d393729cf6035998a3af775f67d3f158589791b67606142065dc92085a2"
+
+[[tasks]]
+name = "backdrivelabs/robolab-green-spoons-in-pot"
+digest = "sha256:a915f020fc41df073989ad769ce717147b51159698b7a0f69064c43422795611"
+
+[[tasks]]
+name = "backdrivelabs/robolab-hammers-in-left-bin"
+digest = "sha256:a334d03dca4470d14a0118d89a42390eb889e61c6635a70d74c9798634ea24c5"
+
+[[tasks]]
+name = "backdrivelabs/robolab-jugs-on-shelf"
+digest = "sha256:cd9463cd105e8b08439a0776b6ca6708067b9bf20114a3999ca4995d6f05653c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-keyboard-out-of-bin"
+digest = "sha256:f6092538482c91b28da77dc1dc4ec5c921239ae2de7ffdbcbc07f2cf09ec09f3"
+
+[[tasks]]
+name = "backdrivelabs/robolab-larger-object-raisin-box-in-bin"
+digest = "sha256:c0cf8446df47160c47a9790a37cb9b6e96f00d35bc7b531476be2a265b6b797f"
+
+[[tasks]]
+name = "backdrivelabs/robolab-marker-in-mug"
+digest = "sha256:d45330bf4fb5911474a874d46238ec6292fca654b592532d728bdc6f7628fa3a"
+
+[[tasks]]
+name = "backdrivelabs/robolab-mouse-on-keyboard"
+digest = "sha256:20a4415b6a8c5c72248d135728c398454ab5a5c54e89a751113a2392902f3f1c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-move-banana-to-bagel-plate"
+digest = "sha256:2af13f28d53b007e024cdb9ca9104fd0bffd122378c0e600c12dc01d9abb6e18"
+
+[[tasks]]
+name = "backdrivelabs/robolab-mustard-above-raisin"
+digest = "sha256:c8914a366d5836c8d298fe8b187ea3370a3bb457ef89ede81e81699771963511"
+
+[[tasks]]
+name = "backdrivelabs/robolab-mustard-in-left-bin"
+digest = "sha256:ffb4831e0f28f7992f196301c0ccf49ad09f144914a82eb9f5d63d8dfb53d048"
+
+[[tasks]]
+name = "backdrivelabs/robolab-mustard-in-right-bin"
+digest = "sha256:d5f04028ba07360ccfa2c8b5a7faae5c1be922e4388b1f0b812405fab980751e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-non-hammer-tools-in-right-bin"
+digest = "sha256:47bd088f8925d6422f67fa0832cbc9e00864d572d0e274e5231485edaf20aec3"
+
+[[tasks]]
+name = "backdrivelabs/robolab-one-bottle-in-square-pail"
+digest = "sha256:e8f8671adb7a418950a61824600203df968e1c513a5ca09073a8ff8649faa8fb"
+
+[[tasks]]
+name = "backdrivelabs/robolab-one-bottle-on-shelf"
+digest = "sha256:c15dd5b7846241837abcee83dd1e4206a1801ebf9d33853cf7f4e457ab7696e1"
+
+[[tasks]]
+name = "backdrivelabs/robolab-phone-or-remote-in-bin"
+digest = "sha256:b215e98d8be60794bf5e9abd937639974c0e94da728f74ad7efdba81bba364a5"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pick-drill"
+digest = "sha256:323da468ac57c4d368ce6f3ac970c9289b4f923b286bbfb4137b64e8b8f5b79a"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pick-glasses"
+digest = "sha256:dbd58465771a7df47abe623a63f1cec17f3b27b3a95eb197fa3a1650159d88e6"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pick-orange-object"
+digest = "sha256:15d3e0d342f2e860e673269397e70ded09371197fde5d9870c115cd3eea103eb"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pick-up-blue-pitcher"
+digest = "sha256:b428cf75a5ad9e29351941790a5894651cc69180758bedf99987da1ee3752a52"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pick-up-green-object"
+digest = "sha256:4634cf0af3d89e68b1cea94e79f5948251d3b00c61df40aa66e7f2055efe56e2"
+
+[[tasks]]
+name = "backdrivelabs/robolab-pink-spoon-in-pot"
+digest = "sha256:3efc48b717bcdeb0ac4cabb92ac1d51125b4163f75a20b98e45366057cde12f5"
+
+[[tasks]]
+name = "backdrivelabs/robolab-plastic-bottles-in-square-pail"
+digest = "sha256:25c5179b2d7a276cba17b60fee027f491a9f29f611a16e27bd6d8e3102058a1b"
+
+[[tasks]]
+name = "backdrivelabs/robolab-put-bowl-on-shelf-top"
+digest = "sha256:ce05a5e8aa8798ed77d07b8b61fc70c6eb9ea3eea24f23ac714d7878ed50dd77"
+
+[[tasks]]
+name = "backdrivelabs/robolab-put-mugs-on-shelf"
+digest = "sha256:ee456e7fd159fd36d609911b99b3d4b2041e87b25550f15e08e8f1a62f41bf60"
+
+[[tasks]]
+name = "backdrivelabs/robolab-put-two-mugs-on-shelf"
+digest = "sha256:a0466238d77d88390442841dea3f88dbf750f1183bd09b8ab0ffa649ae6fb872"
+
+[[tasks]]
+name = "backdrivelabs/robolab-recycle-carton"
+digest = "sha256:27e0cbeee58b4a10bac8629e4cd366a2671b181de2f195b3d1f50f126befe915"
+
+[[tasks]]
+name = "backdrivelabs/robolab-recycle-cartons-on-box"
+digest = "sha256:80c3e57c8abe303b51137840d1fc5df4e04862ce482224785561911c0fdbc8d4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-recycle-cartons-vertical-crate"
+digest = "sha256:eccd23fe3c7a93260e7cca645be6f616991919ac3da33bb22912ea290aa647b4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-red-dishes-in-bin"
+digest = "sha256:116030df0d2b7711e442333e8e613d28e69c5f379cca36d7ae4f5235caf253c4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-red-items-in-bin"
+digest = "sha256:2f08c9e0bf15053ec5ea056286c9c5fa9949e87cfed2fe534b6ae86506c55e78"
+
+[[tasks]]
+name = "backdrivelabs/robolab-reorient-all-mugs"
+digest = "sha256:16715bd1c226e8a4b39b325179ed17673f477ac99c62efe2e96d51d659561c19"
+
+[[tasks]]
+name = "backdrivelabs/robolab-reorient-jug"
+digest = "sha256:b0311c5122f2b31ebca61027e194bd290d0eb6c3d1ce9eaa40173a539aadc335"
+
+[[tasks]]
+name = "backdrivelabs/robolab-reorient-red-mug"
+digest = "sha256:ba23b942e8230281cfa4114c0a7dc5908ab62f9bc167760e77a9b7777ca96608"
+
+[[tasks]]
+name = "backdrivelabs/robolab-reorient-white-mugs"
+digest = "sha256:bf1cdd1c8be5893cd118318f6b11b0e2222b536a9ce8de2621f752e82c1db74a"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-and-banana"
+digest = "sha256:d7fa5f96175ce7cf998549b33ef8db7b53b928735fbab4e0d2b53c662ab21be2"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-behind-bowl"
+digest = "sha256:28a4850d13faa9922fbd38594e87b449d009be074fd7190227ba9e8268036877"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-in-front-of-bowl"
+digest = "sha256:585b3ed35ccdf814c0bc546d73df86d8e5cf5a64292ec9e567bd156a0f2140a2"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-left-of-bowl"
+digest = "sha256:cdb9e54885769b5dd9a62d5853220a14431faeb362f87fe38684939e855ddfea"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-or-banana"
+digest = "sha256:e8bd39c3084c6e4159c4c37a0b42c198bdc48b629cc18d140560f43117726e6f"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-right-of-bowl"
+digest = "sha256:672f782f1cad526093bf5256646a82349479258a7eea8c05fcaf1b27807cafe0"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube"
+digest = "sha256:1abb1d611826f2b28dc4f8847196cc5fea00d024799dd93c7e8fc4dab2330674"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cube-then-banana"
+digest = "sha256:22be79c7499776fc58e9bc6f199a6456f994d519df196b899b52daeb6143386f"
+
+[[tasks]]
+name = "backdrivelabs/robolab-rubiks-cubes-in-bin"
+digest = "sha256:b42ce736a341e37690ef7e6c036a66119df552401756acff37e5b91589ec6f17"
+
+[[tasks]]
+name = "backdrivelabs/robolab-sauce-bottles-crate"
+digest = "sha256:6374a4e0c2b8b7fba6ca5909af92b3e8516f243b4c055d57758a806626ccb0f4"
+
+[[tasks]]
+name = "backdrivelabs/robolab-small-pumpkin-in-bin"
+digest = "sha256:40f913601ffd871c031ac6afa3335c29831e19d8c86f4a61964d64c1dc51a309"
+
+[[tasks]]
+name = "backdrivelabs/robolab-smaller-object-butter-in-bin"
+digest = "sha256:4a3c30a0109b75752acac455d3cc14d88671199368a18a10e83ee0cd4d834bca"
+
+[[tasks]]
+name = "backdrivelabs/robolab-smartphone-in-bin"
+digest = "sha256:2e6c4c0af71dd66ee9dbbf90fc1204f63b7eff5a44d16924fe6fba442b74d10c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-spoon-in-mug"
+digest = "sha256:5c5406bfcc8599944357493eeb18c4d7a54b2b102b958ee7953e518fdb35a9d6"
+
+[[tasks]]
+name = "backdrivelabs/robolab-spoons-in-pot"
+digest = "sha256:f57eef1b7fecda13789f4084efb49e9a086eff617f73dbc5c426793df51edc68"
+
+[[tasks]]
+name = "backdrivelabs/robolab-stack3-rubiks-cube"
+digest = "sha256:aa829f615b26afef6fc3bfe3e20b3003c5c228205a71048f33fc4734bd03c6e7"
+
+[[tasks]]
+name = "backdrivelabs/robolab-stack-white-mugs"
+digest = "sha256:97dc8b13781e4dd18cfb7c623042a7a6ace11bd81ac16a68e76af210afd7bd6d"
+
+[[tasks]]
+name = "backdrivelabs/robolab-stack-yellow-on-red"
+digest = "sha256:661b6f23c5b1616cb119e966ccc2a19beb3a2718c7fa3c3581385aa35f612063"
+
+[[tasks]]
+name = "backdrivelabs/robolab-take-measuring-spoon-out"
+digest = "sha256:8a3b29f81dac602a0ec7d3a4ec1b2609ad8f4a71a9629de4ed20386b2df722be"
+
+[[tasks]]
+name = "backdrivelabs/robolab-take-mugs-off-of-shelf"
+digest = "sha256:86c5661d072b6840233829b89973f826093136acdf5719f8d466ee751bae9cda"
+
+[[tasks]]
+name = "backdrivelabs/robolab-take-spatula-off-shelf"
+digest = "sha256:c580912126ad230c6898e95384b0fdbdc03330a8d8663743e680ab24ede23411"
+
+[[tasks]]
+name = "backdrivelabs/robolab-throw-away-apple"
+digest = "sha256:1ef7b390b7b972d06cdb69f0d8fc9435fde79a7e9e53e0dda4b516511a12dc8c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-throw-away-snacks"
+digest = "sha256:c2ca3932a2cc868b01d9d525b27d9f2e0b973a4fc0f6fd40816e42da59a7d052"
+
+[[tasks]]
+name = "backdrivelabs/robolab-tool-organization-both"
+digest = "sha256:9e011e7abd87b9a7f5e4c7fb796066e835f666e0932e3e7d91f979055511de6b"
+
+[[tasks]]
+name = "backdrivelabs/robolab-tool-organization"
+digest = "sha256:935d6d017d7b21455133df760e90ea7b03c7eaa378af6509dc3a2241454d8276"
+
+[[tasks]]
+name = "backdrivelabs/robolab-tools-picking-all-hammers"
+digest = "sha256:accf05a65790db39b4dbc2cedc5fa772e79672e27f2034c93ffeea74032e0f41"
+
+[[tasks]]
+name = "backdrivelabs/robolab-tools-picking-drill"
+digest = "sha256:7ef54db6501495c2412d15993927fa9a8ba75959a56c5ed96c2dde1e91a2388c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-tools-picking-hammer"
+digest = "sha256:747cce4648fd5591874071b8935ac6f8667797cfeb5ea22435cfd8062f0daf3c"
+
+[[tasks]]
+name = "backdrivelabs/robolab-toy-in-bin"
+digest = "sha256:39eb2e16ddb3f2a0d0ff835d6c064132c3917219232a93c41e8ff0d3578b1d46"
+
+[[tasks]]
+name = "backdrivelabs/robolab-unstack-rubiks-cube"
+digest = "sha256:bd4096d31a4d682f501e02138659278225a3e982c15e9094bc3829d2924418cd"
+
+[[tasks]]
+name = "backdrivelabs/robolab-utensils-in-mug"
+digest = "sha256:d4fbee3960e3f511661044ae67b371fdff91e4786c74d5636550cd9449b03869"
+
+[[tasks]]
+name = "backdrivelabs/robolab-white-mug-in-center-of-table"
+digest = "sha256:b50a102f366540b0f4c5cecaf4f5bc114ff0822b9a5dbc4554659950bbcfe244"
+
+[[tasks]]
+name = "backdrivelabs/robolab-white-mugs-in-bin"
+digest = "sha256:63eacdd613cdca5d1383fd0dcbebed6fcf92e7d1f3425d62d9985f433adf5267"
+
+[[tasks]]
+name = "backdrivelabs/robolab-wood-spatula-to-bowl"
+digest = "sha256:7cd2abab363095f32df2c8a5f22013e9ddaa78ebc55460247a38ab2364c5000e"
+
+[[tasks]]
+name = "backdrivelabs/robolab-yellow-and-white-objects-in-bin"
+digest = "sha256:e1b5c7e0c3a33ab9cdf53ff89c694b61439a4469bdf6fe423a2c5b08d526f238"
+
+[[tasks]]
+name = "backdrivelabs/robolab-yogurt-in-bowl"
+digest = "sha256:b45ad12883b190cbe1f5b2df7fb2fabf5fad8ea68b7596125b8afe236af3ba3e"
+
