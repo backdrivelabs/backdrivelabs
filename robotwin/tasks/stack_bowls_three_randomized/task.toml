@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robotwin-stack-bowls-three-randomized"
+description = "RoboTwin 2.0 `stack_bowls_three` (randomized): write a bimanual robot policy that solves the task in simulation. Stack the three bowls on top of each other."
+keywords = ["robotics", "manipulation", "bimanual", "simulation", "sapien", "robotwin", "randomized"]
+
+[metadata]
+benchmark = "RoboTwin 2.0"
+robotwin_task = "stack_bowls_three"
+robotwin_task_config = "demo_randomized"
+robotwin_commit = "11702113eb0ef07d57222e2de88770d020b925c5"
+setting = "randomized"
+embodiment = "aloha-agilex"
+step_limit = 1200
+eval_episodes = 100
+source = "https://github.com/RoboTwin-Platform/RoboTwin"
+paper = "https://arxiv.org/abs/2506.18088"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 31800
+
+[verifier.env]
+ROBOTWIN_TASK = "stack_bowls_three"
+ROBOTWIN_TASK_CONFIG = "demo_randomized"
+ROBOTWIN_TEST_NUM = "100"
+ROBOTWIN_SEED = "0"
+ROBOTWIN_ACTION_TYPE = "joint"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 32768
+storage_mb = 102400
+gpus = 1

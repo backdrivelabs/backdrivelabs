@@ -1,0 +1,1002 @@
+[
+  {
+    "task": "adjust_bottle",
+    "directory": "adjust_bottle",
+    "harbor_name": "backdrivelabs/robotwin-adjust-bottle",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Pick up the bottle on the table head-up with the correct arm."
+  },
+  {
+    "task": "adjust_bottle",
+    "directory": "adjust_bottle_randomized",
+    "harbor_name": "backdrivelabs/robotwin-adjust-bottle-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Pick up the bottle on the table head-up with the correct arm."
+  },
+  {
+    "task": "beat_block_hammer",
+    "directory": "beat_block_hammer",
+    "harbor_name": "backdrivelabs/robotwin-beat-block-hammer",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "There is a hammer and a block on the table, use the arm to <grab the hammer> and <beat the block>."
+  },
+  {
+    "task": "beat_block_hammer",
+    "directory": "beat_block_hammer_randomized",
+    "harbor_name": "backdrivelabs/robotwin-beat-block-hammer-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "There is a hammer and a block on the table, use the arm to <grab the hammer> and <beat the block>."
+  },
+  {
+    "task": "blocks_ranking_rgb",
+    "directory": "blocks_ranking_rgb",
+    "harbor_name": "backdrivelabs/robotwin-blocks-ranking-rgb",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "<Place> the red block, green block, and blue block <in the order> of red, green, and blue from left to right, <placing in a row>."
+  },
+  {
+    "task": "blocks_ranking_rgb",
+    "directory": "blocks_ranking_rgb_randomized",
+    "harbor_name": "backdrivelabs/robotwin-blocks-ranking-rgb-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "<Place> the red block, green block, and blue block <in the order> of red, green, and blue from left to right, <placing in a row>."
+  },
+  {
+    "task": "blocks_ranking_size",
+    "directory": "blocks_ranking_size",
+    "harbor_name": "backdrivelabs/robotwin-blocks-ranking-size",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "There are three blocks on the table, the color of the blocks is random, move the blocks to the center of the table, and arrange them from largest to smallest, from left to right."
+  },
+  {
+    "task": "blocks_ranking_size",
+    "directory": "blocks_ranking_size_randomized",
+    "harbor_name": "backdrivelabs/robotwin-blocks-ranking-size-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "There are three blocks on the table, the color of the blocks is random, move the blocks to the center of the table, and arrange them from largest to smallest, from left to right."
+  },
+  {
+    "task": "click_alarmclock",
+    "directory": "click_alarmclock",
+    "harbor_name": "backdrivelabs/robotwin-click-alarmclock",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Click the alarm clock's center of the top side button on the table."
+  },
+  {
+    "task": "click_alarmclock",
+    "directory": "click_alarmclock_randomized",
+    "harbor_name": "backdrivelabs/robotwin-click-alarmclock-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Click the alarm clock's center of the top side button on the table."
+  },
+  {
+    "task": "click_bell",
+    "directory": "click_bell",
+    "harbor_name": "backdrivelabs/robotwin-click-bell",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Click the <bell's top center> on the table."
+  },
+  {
+    "task": "click_bell",
+    "directory": "click_bell_randomized",
+    "harbor_name": "backdrivelabs/robotwin-click-bell-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Click the <bell's top center> on the table."
+  },
+  {
+    "task": "dump_bin_bigbin",
+    "directory": "dump_bin_bigbin",
+    "harbor_name": "backdrivelabs/robotwin-dump-bin-bigbin",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Grab the small bin and pour the balls into the big bin."
+  },
+  {
+    "task": "dump_bin_bigbin",
+    "directory": "dump_bin_bigbin_randomized",
+    "harbor_name": "backdrivelabs/robotwin-dump-bin-bigbin-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Grab the small bin and pour the balls into the big bin."
+  },
+  {
+    "task": "grab_roller",
+    "directory": "grab_roller",
+    "harbor_name": "backdrivelabs/robotwin-grab-roller",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use both arms to grab the roller on the table."
+  },
+  {
+    "task": "grab_roller",
+    "directory": "grab_roller_randomized",
+    "harbor_name": "backdrivelabs/robotwin-grab-roller-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use both arms to grab the roller on the table."
+  },
+  {
+    "task": "handover_block",
+    "directory": "handover_block",
+    "harbor_name": "backdrivelabs/robotwin-handover-block",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "Use the left arm to grasp the red block on the table, handover it to the right arm and place it on the blue pad."
+  },
+  {
+    "task": "handover_block",
+    "directory": "handover_block_randomized",
+    "harbor_name": "backdrivelabs/robotwin-handover-block-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "Use the left arm to grasp the red block on the table, handover it to the right arm and place it on the blue pad."
+  },
+  {
+    "task": "handover_mic",
+    "directory": "handover_mic",
+    "harbor_name": "backdrivelabs/robotwin-handover-mic",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Use one arm to grasp the microphone on the table and handover it to the other arm."
+  },
+  {
+    "task": "handover_mic",
+    "directory": "handover_mic_randomized",
+    "harbor_name": "backdrivelabs/robotwin-handover-mic-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Use one arm to grasp the microphone on the table and handover it to the other arm."
+  },
+  {
+    "task": "hanging_mug",
+    "directory": "hanging_mug",
+    "harbor_name": "backdrivelabs/robotwin-hanging-mug",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 900,
+    "description": "Use left arm to pick the mug on the table, rotate the mug and put the mug down in the middle of the table, use the right arm to pick the mug and hang it onto the rack."
+  },
+  {
+    "task": "hanging_mug",
+    "directory": "hanging_mug_randomized",
+    "harbor_name": "backdrivelabs/robotwin-hanging-mug-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 900,
+    "description": "Use left arm to pick the mug on the table, rotate the mug and put the mug down in the middle of the table, use the right arm to pick the mug and hang it onto the rack."
+  },
+  {
+    "task": "lift_pot",
+    "directory": "lift_pot",
+    "harbor_name": "backdrivelabs/robotwin-lift-pot",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use BOTH!!! arms to lift the pot."
+  },
+  {
+    "task": "lift_pot",
+    "directory": "lift_pot_randomized",
+    "harbor_name": "backdrivelabs/robotwin-lift-pot-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use BOTH!!! arms to lift the pot."
+  },
+  {
+    "task": "move_can_pot",
+    "directory": "move_can_pot",
+    "harbor_name": "backdrivelabs/robotwin-move-can-pot",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "There is a can and a pot on the table, use one arm to <pick up the can> and <move it to beside the pot>."
+  },
+  {
+    "task": "move_can_pot",
+    "directory": "move_can_pot_randomized",
+    "harbor_name": "backdrivelabs/robotwin-move-can-pot-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "There is a can and a pot on the table, use one arm to <pick up the can> and <move it to beside the pot>."
+  },
+  {
+    "task": "move_pillbottle_pad",
+    "directory": "move_pillbottle_pad",
+    "harbor_name": "backdrivelabs/robotwin-move-pillbottle-pad",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to pick the pillbottle and place it onto the pad."
+  },
+  {
+    "task": "move_pillbottle_pad",
+    "directory": "move_pillbottle_pad_randomized",
+    "harbor_name": "backdrivelabs/robotwin-move-pillbottle-pad-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to pick the pillbottle and place it onto the pad."
+  },
+  {
+    "task": "move_playingcard_away",
+    "directory": "move_playingcard_away",
+    "harbor_name": "backdrivelabs/robotwin-move-playingcard-away",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use the arm to <pick up the playing card> and <move it away from the table>.For example, if the playing card is on the outward side of the table, you should move it further outward side of the table."
+  },
+  {
+    "task": "move_playingcard_away",
+    "directory": "move_playingcard_away_randomized",
+    "harbor_name": "backdrivelabs/robotwin-move-playingcard-away-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use the arm to <pick up the playing card> and <move it away from the table>.For example, if the playing card is on the outward side of the table, you should move it further outward side of the table."
+  },
+  {
+    "task": "move_stapler_pad",
+    "directory": "move_stapler_pad",
+    "harbor_name": "backdrivelabs/robotwin-move-stapler-pad",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to move the stapler to a colored mat."
+  },
+  {
+    "task": "move_stapler_pad",
+    "directory": "move_stapler_pad_randomized",
+    "harbor_name": "backdrivelabs/robotwin-move-stapler-pad-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to move the stapler to a colored mat."
+  },
+  {
+    "task": "open_laptop",
+    "directory": "open_laptop",
+    "harbor_name": "backdrivelabs/robotwin-open-laptop",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to open the laptop."
+  },
+  {
+    "task": "open_laptop",
+    "directory": "open_laptop_randomized",
+    "harbor_name": "backdrivelabs/robotwin-open-laptop-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to open the laptop."
+  },
+  {
+    "task": "open_microwave",
+    "directory": "open_microwave",
+    "harbor_name": "backdrivelabs/robotwin-open-microwave",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1500,
+    "description": "Use one arm to open the microwave."
+  },
+  {
+    "task": "open_microwave",
+    "directory": "open_microwave_randomized",
+    "harbor_name": "backdrivelabs/robotwin-open-microwave-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1500,
+    "description": "Use one arm to open the microwave."
+  },
+  {
+    "task": "pick_diverse_bottles",
+    "directory": "pick_diverse_bottles",
+    "harbor_name": "backdrivelabs/robotwin-pick-diverse-bottles",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Simultaneously pick up the two different bottles, one with each arm."
+  },
+  {
+    "task": "pick_diverse_bottles",
+    "directory": "pick_diverse_bottles_randomized",
+    "harbor_name": "backdrivelabs/robotwin-pick-diverse-bottles-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Simultaneously pick up the two different bottles, one with each arm."
+  },
+  {
+    "task": "pick_dual_bottles",
+    "directory": "pick_dual_bottles",
+    "harbor_name": "backdrivelabs/robotwin-pick-dual-bottles",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Simultaneously pick up one bottle with each arm."
+  },
+  {
+    "task": "pick_dual_bottles",
+    "directory": "pick_dual_bottles_randomized",
+    "harbor_name": "backdrivelabs/robotwin-pick-dual-bottles-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Simultaneously pick up one bottle with each arm."
+  },
+  {
+    "task": "place_a2b_left",
+    "directory": "place_a2b_left",
+    "harbor_name": "backdrivelabs/robotwin-place-a2b-left",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place object A on the left of object B."
+  },
+  {
+    "task": "place_a2b_left",
+    "directory": "place_a2b_left_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-a2b-left-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place object A on the left of object B."
+  },
+  {
+    "task": "place_a2b_right",
+    "directory": "place_a2b_right",
+    "harbor_name": "backdrivelabs/robotwin-place-a2b-right",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place object A on the right of object B."
+  },
+  {
+    "task": "place_a2b_right",
+    "directory": "place_a2b_right_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-a2b-right-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place object A on the right of object B."
+  },
+  {
+    "task": "place_bread_basket",
+    "directory": "place_bread_basket",
+    "harbor_name": "backdrivelabs/robotwin-place-bread-basket",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Place every bread on the table into the basket, using the available arm or arms."
+  },
+  {
+    "task": "place_bread_basket",
+    "directory": "place_bread_basket_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-bread-basket-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Place every bread on the table into the basket, using the available arm or arms."
+  },
+  {
+    "task": "place_bread_skillet",
+    "directory": "place_bread_skillet",
+    "harbor_name": "backdrivelabs/robotwin-place-bread-skillet",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use one arm to lift and hold the skillet while the other arm places the bread into it."
+  },
+  {
+    "task": "place_bread_skillet",
+    "directory": "place_bread_skillet_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-bread-skillet-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use one arm to lift and hold the skillet while the other arm places the bread into it."
+  },
+  {
+    "task": "place_burger_fries",
+    "directory": "place_burger_fries",
+    "harbor_name": "backdrivelabs/robotwin-place-burger-fries",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Simultaneously pick up the hamburger and fries with both arms, then place both foods on the tray."
+  },
+  {
+    "task": "place_burger_fries",
+    "directory": "place_burger_fries_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-burger-fries-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Simultaneously pick up the hamburger and fries with both arms, then place both foods on the tray."
+  },
+  {
+    "task": "place_can_basket",
+    "directory": "place_can_basket",
+    "harbor_name": "backdrivelabs/robotwin-place-can-basket",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to pick up the can, put it into the basket, and use another arm to lift the basket."
+  },
+  {
+    "task": "place_can_basket",
+    "directory": "place_can_basket_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-can-basket-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to pick up the can, put it into the basket, and use another arm to lift the basket."
+  },
+  {
+    "task": "place_cans_plasticbox",
+    "directory": "place_cans_plasticbox",
+    "harbor_name": "backdrivelabs/robotwin-place-cans-plasticbox",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "Simultaneously pick up both cans with separate arms, then place the left can and right can into the plastic box."
+  },
+  {
+    "task": "place_cans_plasticbox",
+    "directory": "place_cans_plasticbox_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-cans-plasticbox-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "Simultaneously pick up both cans with separate arms, then place the left can and right can into the plastic box."
+  },
+  {
+    "task": "place_container_plate",
+    "directory": "place_container_plate",
+    "harbor_name": "backdrivelabs/robotwin-place-container-plate",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Place the container onto the plate."
+  },
+  {
+    "task": "place_container_plate",
+    "directory": "place_container_plate_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-container-plate-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Place the container onto the plate."
+  },
+  {
+    "task": "place_dual_shoes",
+    "directory": "place_dual_shoes",
+    "harbor_name": "backdrivelabs/robotwin-place-dual-shoes",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Use both arms to pick up the two shoes on the table and put them in the shoebox, with the shoe tip pointing to the left."
+  },
+  {
+    "task": "place_dual_shoes",
+    "directory": "place_dual_shoes_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-dual-shoes-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 600,
+    "description": "Use both arms to pick up the two shoes on the table and put them in the shoebox, with the shoe tip pointing to the left."
+  },
+  {
+    "task": "place_empty_cup",
+    "directory": "place_empty_cup",
+    "harbor_name": "backdrivelabs/robotwin-place-empty-cup",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use an arm to place the empty cup on the coaster."
+  },
+  {
+    "task": "place_empty_cup",
+    "directory": "place_empty_cup_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-empty-cup-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use an arm to place the empty cup on the coaster."
+  },
+  {
+    "task": "place_fan",
+    "directory": "place_fan",
+    "harbor_name": "backdrivelabs/robotwin-place-fan",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the fan and place it on a colored mat, <make sure the fan is facing the robot!(THIS MUST BE REFERRED TO>."
+  },
+  {
+    "task": "place_fan",
+    "directory": "place_fan_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-fan-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the fan and place it on a colored mat, <make sure the fan is facing the robot!(THIS MUST BE REFERRED TO>."
+  },
+  {
+    "task": "place_mouse_pad",
+    "directory": "place_mouse_pad",
+    "harbor_name": "backdrivelabs/robotwin-place-mouse-pad",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the mouse and place it on a colored mat."
+  },
+  {
+    "task": "place_mouse_pad",
+    "directory": "place_mouse_pad_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-mouse-pad-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the mouse and place it on a colored mat."
+  },
+  {
+    "task": "place_object_basket",
+    "directory": "place_object_basket",
+    "harbor_name": "backdrivelabs/robotwin-place-object-basket",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to grab the target object and put it in the basket, then use the other arm to grab the basket, and finally move the basket slightly away."
+  },
+  {
+    "task": "place_object_basket",
+    "directory": "place_object_basket_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-object-basket-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to grab the target object and put it in the basket, then use the other arm to grab the basket, and finally move the basket slightly away."
+  },
+  {
+    "task": "place_object_scale",
+    "directory": "place_object_scale",
+    "harbor_name": "backdrivelabs/robotwin-place-object-scale",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to grab the object and put it on the scale."
+  },
+  {
+    "task": "place_object_scale",
+    "directory": "place_object_scale_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-object-scale-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to grab the object and put it on the scale."
+  },
+  {
+    "task": "place_object_stand",
+    "directory": "place_object_stand",
+    "harbor_name": "backdrivelabs/robotwin-place-object-stand",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place the object on the stand."
+  },
+  {
+    "task": "place_object_stand",
+    "directory": "place_object_stand_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-object-stand-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use appropriate arm to place the object on the stand."
+  },
+  {
+    "task": "place_phone_stand",
+    "directory": "place_phone_stand",
+    "harbor_name": "backdrivelabs/robotwin-place-phone-stand",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Pick up the phone and put it on the phone stand."
+  },
+  {
+    "task": "place_phone_stand",
+    "directory": "place_phone_stand_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-phone-stand-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Pick up the phone and put it on the phone stand."
+  },
+  {
+    "task": "place_shoe",
+    "directory": "place_shoe",
+    "harbor_name": "backdrivelabs/robotwin-place-shoe",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use one arm to grab the shoe from the table and place it on the mat."
+  },
+  {
+    "task": "place_shoe",
+    "directory": "place_shoe_randomized",
+    "harbor_name": "backdrivelabs/robotwin-place-shoe-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Use one arm to grab the shoe from the table and place it on the mat."
+  },
+  {
+    "task": "press_stapler",
+    "directory": "press_stapler",
+    "harbor_name": "backdrivelabs/robotwin-press-stapler",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to press the stapler."
+  },
+  {
+    "task": "press_stapler",
+    "directory": "press_stapler_randomized",
+    "harbor_name": "backdrivelabs/robotwin-press-stapler-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use one arm to press the stapler."
+  },
+  {
+    "task": "put_bottles_dustbin",
+    "directory": "put_bottles_dustbin",
+    "harbor_name": "backdrivelabs/robotwin-put-bottles-dustbin",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1700,
+    "description": "Use arms to grab the bottles and put them into the dustbin to the left of the table."
+  },
+  {
+    "task": "put_bottles_dustbin",
+    "directory": "put_bottles_dustbin_randomized",
+    "harbor_name": "backdrivelabs/robotwin-put-bottles-dustbin-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1700,
+    "description": "Use arms to grab the bottles and put them into the dustbin to the left of the table."
+  },
+  {
+    "task": "put_object_cabinet",
+    "directory": "put_object_cabinet",
+    "harbor_name": "backdrivelabs/robotwin-put-object-cabinet",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to hold the object and the other arm to open the cabinet drawer, then place the object inside."
+  },
+  {
+    "task": "put_object_cabinet",
+    "directory": "put_object_cabinet_randomized",
+    "harbor_name": "backdrivelabs/robotwin-put-object-cabinet-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Use one arm to hold the object and the other arm to open the cabinet drawer, then place the object inside."
+  },
+  {
+    "task": "rotate_qrcode",
+    "directory": "rotate_qrcode",
+    "harbor_name": "backdrivelabs/robotwin-rotate-qrcode",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use arm to catch the qrcode board on the table, pick it up, rotate to let the qrcode face towards you, then put it back on the table and release it."
+  },
+  {
+    "task": "rotate_qrcode",
+    "directory": "rotate_qrcode_randomized",
+    "harbor_name": "backdrivelabs/robotwin-rotate-qrcode-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use arm to catch the qrcode board on the table, pick it up, rotate to let the qrcode face towards you, then put it back on the table and release it."
+  },
+  {
+    "task": "scan_object",
+    "directory": "scan_object",
+    "harbor_name": "backdrivelabs/robotwin-scan-object",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Simultaneously pick up the scanner and the object with separate arms, then scan the object."
+  },
+  {
+    "task": "scan_object",
+    "directory": "scan_object_randomized",
+    "harbor_name": "backdrivelabs/robotwin-scan-object-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 500,
+    "description": "Simultaneously pick up the scanner and the object with separate arms, then scan the object."
+  },
+  {
+    "task": "shake_bottle",
+    "directory": "shake_bottle",
+    "harbor_name": "backdrivelabs/robotwin-shake-bottle",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Shake the bottle with proper arm."
+  },
+  {
+    "task": "shake_bottle",
+    "directory": "shake_bottle_randomized",
+    "harbor_name": "backdrivelabs/robotwin-shake-bottle-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Shake the bottle with proper arm."
+  },
+  {
+    "task": "shake_bottle_horizontally",
+    "directory": "shake_bottle_horizontally",
+    "harbor_name": "backdrivelabs/robotwin-shake-bottle-horizontally",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Shake the bottle horizontally with proper arm."
+  },
+  {
+    "task": "shake_bottle_horizontally",
+    "directory": "shake_bottle_horizontally_randomized",
+    "harbor_name": "backdrivelabs/robotwin-shake-bottle-horizontally-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 700,
+    "description": "Shake the bottle horizontally with proper arm."
+  },
+  {
+    "task": "stack_blocks_three",
+    "directory": "stack_blocks_three",
+    "harbor_name": "backdrivelabs/robotwin-stack-blocks-three",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "Build a three-block stack at the center by placing the red block first, the green block on red, and the blue block on green."
+  },
+  {
+    "task": "stack_blocks_three",
+    "directory": "stack_blocks_three_randomized",
+    "harbor_name": "backdrivelabs/robotwin-stack-blocks-three-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "Build a three-block stack at the center by placing the red block first, the green block on red, and the blue block on green."
+  },
+  {
+    "task": "stack_blocks_two",
+    "directory": "stack_blocks_two",
+    "harbor_name": "backdrivelabs/robotwin-stack-blocks-two",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "There are two blocks on the table, the color of the blocks is <red, green>, <move the blocks to the center of the table>, and <stack the geen block on the red block>."
+  },
+  {
+    "task": "stack_blocks_two",
+    "directory": "stack_blocks_two_randomized",
+    "harbor_name": "backdrivelabs/robotwin-stack-blocks-two-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 800,
+    "description": "There are two blocks on the table, the color of the blocks is <red, green>, <move the blocks to the center of the table>, and <stack the geen block on the red block>."
+  },
+  {
+    "task": "stack_bowls_three",
+    "directory": "stack_bowls_three",
+    "harbor_name": "backdrivelabs/robotwin-stack-bowls-three",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "Stack the three bowls on top of each other."
+  },
+  {
+    "task": "stack_bowls_three",
+    "directory": "stack_bowls_three_randomized",
+    "harbor_name": "backdrivelabs/robotwin-stack-bowls-three-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 1200,
+    "description": "Stack the three bowls on top of each other."
+  },
+  {
+    "task": "stack_bowls_two",
+    "directory": "stack_bowls_two",
+    "harbor_name": "backdrivelabs/robotwin-stack-bowls-two",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 900,
+    "description": "Stack the two bowls on top of each other."
+  },
+  {
+    "task": "stack_bowls_two",
+    "directory": "stack_bowls_two_randomized",
+    "harbor_name": "backdrivelabs/robotwin-stack-bowls-two-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 900,
+    "description": "Stack the two bowls on top of each other."
+  },
+  {
+    "task": "stamp_seal",
+    "directory": "stamp_seal",
+    "harbor_name": "backdrivelabs/robotwin-stamp-seal",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the stamp and stamp onto the specific color mat."
+  },
+  {
+    "task": "stamp_seal",
+    "directory": "stamp_seal_randomized",
+    "harbor_name": "backdrivelabs/robotwin-stamp-seal-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Grab the stamp and stamp onto the specific color mat."
+  },
+  {
+    "task": "turn_switch",
+    "directory": "turn_switch",
+    "harbor_name": "backdrivelabs/robotwin-turn-switch",
+    "task_config": "demo_clean",
+    "setting": "clean",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use the robotic arm to click the switch."
+  },
+  {
+    "task": "turn_switch",
+    "directory": "turn_switch_randomized",
+    "harbor_name": "backdrivelabs/robotwin-turn-switch-randomized",
+    "task_config": "demo_randomized",
+    "setting": "randomized",
+    "episodes": 100,
+    "step_limit": 400,
+    "description": "Use the robotic arm to click the switch."
+  }
+]

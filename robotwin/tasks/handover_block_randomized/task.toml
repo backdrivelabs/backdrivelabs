@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robotwin-handover-block-randomized"
+description = "RoboTwin 2.0 `handover_block` (randomized): write a bimanual robot policy that solves the task in simulation. Use the left arm to grasp the red block on the table, handover it to the right arm and place it on the blue pad."
+keywords = ["robotics", "manipulation", "bimanual", "simulation", "sapien", "robotwin", "randomized"]
+
+[metadata]
+benchmark = "RoboTwin 2.0"
+robotwin_task = "handover_block"
+robotwin_task_config = "demo_randomized"
+robotwin_commit = "11702113eb0ef07d57222e2de88770d020b925c5"
+setting = "randomized"
+embodiment = "aloha-agilex"
+step_limit = 800
+eval_episodes = 100
+source = "https://github.com/RoboTwin-Platform/RoboTwin"
+paper = "https://arxiv.org/abs/2506.18088"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 21800
+
+[verifier.env]
+ROBOTWIN_TASK = "handover_block"
+ROBOTWIN_TASK_CONFIG = "demo_randomized"
+ROBOTWIN_TEST_NUM = "100"
+ROBOTWIN_SEED = "0"
+ROBOTWIN_ACTION_TYPE = "joint"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 32768
+storage_mb = 102400
+gpus = 1

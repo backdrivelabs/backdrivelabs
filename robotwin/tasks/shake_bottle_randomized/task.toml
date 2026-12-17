@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "backdrivelabs/robotwin-shake-bottle-randomized"
+description = "RoboTwin 2.0 `shake_bottle` (randomized): write a bimanual robot policy that solves the task in simulation. Shake the bottle with proper arm."
+keywords = ["robotics", "manipulation", "bimanual", "simulation", "sapien", "robotwin", "randomized"]
+
+[metadata]
+benchmark = "RoboTwin 2.0"
+robotwin_task = "shake_bottle"
+robotwin_task_config = "demo_randomized"
+robotwin_commit = "11702113eb0ef07d57222e2de88770d020b925c5"
+setting = "randomized"
+embodiment = "aloha-agilex"
+step_limit = 700
+eval_episodes = 100
+source = "https://github.com/RoboTwin-Platform/RoboTwin"
+paper = "https://arxiv.org/abs/2506.18088"
+license = "MIT"
+
+[agent]
+timeout_sec = 14400
+
+[verifier]
+timeout_sec = 19300
+
+[verifier.env]
+ROBOTWIN_TASK = "shake_bottle"
+ROBOTWIN_TASK_CONFIG = "demo_randomized"
+ROBOTWIN_TEST_NUM = "100"
+ROBOTWIN_SEED = "0"
+ROBOTWIN_ACTION_TYPE = "joint"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 32768
+storage_mb = 102400
+gpus = 1
